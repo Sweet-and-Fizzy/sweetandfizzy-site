@@ -16,7 +16,7 @@ groups:
     blurb: An agent that answers ACCESS support questions from docs and live system data.
     link: { label: ACCESS AI Assistant case study, href: /work/access-ai-assistant/ }
     papers:
-      - { venue: "HUST workshop at SC26 · Accepted, November 2026", title: "From Answering to Acting: An AI Agent for Research Computing User Support", authors: "A. Pasquale, V. Gazula, J. E. Bacal", summary: "How the ACCESS AI Assistant combines documentation search with live data from MCP servers, and how we test its answers." }
+      - { venue: "HUST workshop at SC26 · November 2026", title: "From Answering to Acting: An AI Agent for Research Computing User Support", authors: "A. Pasquale, V. Gazula, J. E. Bacal", summary: "How the ACCESS AI Assistant combines documentation search with live data from MCP servers, and how we test its answers.", doi: 10.1109/SCW72768.2026.00244 }
   - title: Connect.CI
     color: blue
     blurb: The community platform shared by 13 research computing communities.

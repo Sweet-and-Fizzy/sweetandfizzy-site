@@ -139,9 +139,10 @@ cta:
   body: Tell us about your documentation and your data sources. The ACCESS agent is open source, so we can start from it.
   button: Tell us about your program
 paper:
-  kicker: Paper · HUST at SC26 · Forthcoming
+  kicker: Paper · HUST at SC26
   title: "From Answering to Acting: An AI Agent for Research Computing User Support"
   authors: A. Pasquale, V. Gazula, J. E. Bacal. November 2026.
+  doi: 10.1109/SCW72768.2026.00244
 links:
   title: Check the work
   items:

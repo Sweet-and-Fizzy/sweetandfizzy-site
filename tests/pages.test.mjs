@@ -19,16 +19,9 @@ test('Connect.CI says 13 communities', { skip: !built }, () => {
   assert.match(read('connect-ci'), />13</);
 });
 
-test('Publications lists the HUST paper without a link', { skip: !built }, () => {
-  const html = read('publications');
-  const li = html.match(/<li(?=[\s>])[^>]*>(?:(?!<\/?li[\s>])[\s\S])*From Answering to Acting[\s\S]*?<\/li>/);
-  assert.ok(li, 'HUST entry missing');
-  assert.equal(/<a\b/.test(li[0]), false);
-});
-
 test('Publications links each published paper to its DOI', { skip: !built }, () => {
   const html = read('publications');
-  for (const doi of ['10.1145/3785462.3815904', '10.1145/3785462.3815803', '10.1145/3569951.3597590', '10.22369/issn.2153-4136/13/2/4', '10.1145/3437359.3465606'])
+  for (const doi of ['10.1109/SCW72768.2026.00244', '10.1145/3785462.3815904', '10.1145/3785462.3815803', '10.1145/3569951.3597590', '10.22369/issn.2153-4136/13/2/4', '10.1145/3437359.3465606'])
     assert.ok(html.includes(`https://doi.org/${doi}`), doi);
 });
 
