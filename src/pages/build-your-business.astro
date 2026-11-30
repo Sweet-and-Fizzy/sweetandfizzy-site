@@ -1,0 +1,206 @@
+---
+import Base from '../layouts/Base.astro';
+import Pic from '../components/Pic.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/sections/CtaBand.astro';
+import eggz from '../assets/work/eggz-website.jpg';
+import banktell from '../assets/home/banktell.jpg';
+import corvid from '../assets/home/corvid.jpg';
+import rsl from '../assets/home/rsl.jpg';
+import jemurai from '../assets/home/jemurai.jpg';
+
+// Copy from the "Build your business page" board.
+const services = [
+  {"t": "Product design", "x": "Research, flows and interface design that turn an idea into something people can use and investors can see."},
+  {"t": "Development", "x": "Web apps, integrations and data pipelines, built to pass the scrutiny of partners, auditors and customers."},
+  {"t": "AI where it fits", "x": "Features that save your users real time, not a chatbot added for the pitch deck."},
+  {"t": "Brand and marketing", "x": "Names, logos, websites and launch campaigns, so a young company looks like one people can trust."},
+  {"t": "Analytics", "x": "Tracking that shows who signs up, what they use and where they drop off, so decisions rest on numbers."},
+  {"t": "Launch and after", "x": "Hosting, monitoring and steady improvement once real customers arrive. You own the code."},
+];
+const sprints = [
+  {"t": "You have an idea", "x": "Hands-on sessions sharpen it into an MVP scope, so you know what to build first.", "items": ["A first version scoped to what users need", "Designs you can put in front of people", "A budget and timeline you can show investors"]},
+  {"t": "You already run a product", "x": "We map what you have and work out what to keep, replace or license, and what to build next.", "items": ["What to keep, replace or license, and what each costs to run", "A scope you can put out to bid, and a shortlist of vendors", "A plan that shows investors what the next stage costs"]},
+];
+const steps = [
+  {"t": "Start with discovery", "x": "A fixed-price sprint, so you see how we work before committing to more."},
+  {"t": "Build in steps", "x": "Releases you can show users, partners and investors, each one tested before it goes out."},
+  {"t": "Grow with you", "x": "Ongoing development, and leadership help if you want it, as the business finds its footing."},
+];
+const built = ["The brand, website and ad campaigns", "The web app, from sign-up to portfolio", "Gifts that go from a card or bank to an invested account", "Identity checks and investment accounts for kids"];
+const business = ["Financial model and pricing", "Client agreements and policies", "Getting financial partners on board"];
+const more: { n: string; img: ImageMetadata; x: string; href?: string }[] = [
+  { n: 'BankTell', img: banktell, x: 'A bank finder for businesses that maps nearby banks and requests quotes.' },
+  { n: 'Corvid Partners', img: corvid, x: 'Accurate bond calculations, on a platform the client can run.', href: '/work/corvid-partners/' },
+  { n: 'Reading Success Lab', img: rsl, x: 'Online reading screening and practice from 17 years of UMass research.' },
+  { n: 'Jemurai', img: jemurai, x: 'Brand, content strategy, site, campaigns and product work for a cybersecurity firm.' },
+];
+const delay = (i: number) => `--d: ${(i * 0.1).toFixed(1)}s`;
+---
+<Base title="Build your business" description="Product design, software and fractional leadership for founders and growing companies, from a first version to the platform you already run.">
+  <div class="bz">
+  <section class="page-hero" aria-labelledby="bz-title">
+    <div class="wrap hero-in bz-hero">
+      <div class="bz-intro">
+        <p class="eyebrow-xl">For founders and growing companies</p>
+        <h1 id="bz-title" class="h1-xl">Your software, and the business around it.</h1>
+        <p class="bz-lead">From a first version to the platform you already run, we design, build and untangle the product, and help with the partners, plans and decisions that come with it.</p>
+        <div class="bz-acts">
+          <a class="btn btn-light" href="/contact/?audience=startup">Talk about your business<Icon name="arrow-right" class="ar" size={20} stroke={2} /></a>
+          <a class="lk lk-light cta-lk" href="/work/eggz/">Read the Eggz story</a>
+        </div>
+      </div>
+      <svg class="bz-icon" aria-hidden="true" width="300" height="300" viewBox="0 0 300 300" style="flex: none; display: block">
+<path fill="#ef4326" d="M50 74h220v190H50z"></path>
+<path fill="#ffffff" d="M36 60h220v190H36z"></path>
+<path fill="#d6d6d6" d="M36 60h220v30H36z"></path>
+<g fill="#111111"><circle cx="54" cy="75" r="5"></circle><circle cx="70" cy="75" r="5"></circle><circle cx="86" cy="75" r="5"></circle></g>
+<g fill="#111111">
+<rect class="bz-bar" x="66" y="182" width="40" height="44" style="--d: .2s"></rect>
+<rect class="bz-bar" x="126" y="148" width="40" height="78" style="--d: .35s"></rect>
+<rect class="bz-bar" x="186" y="108" width="40" height="118" style="--d: .5s"></rect>
+</g>
+<g class="bz-fizz">
+<circle cx="262" cy="42" r="16" fill="#5abdff"></circle>
+<circle cx="286" cy="84" r="10" fill="#ef4326"></circle>
+<circle cx="250" cy="8" r="8" fill="#fcee21"></circle>
+</g>
+</svg>
+    </div>
+  </section>
+
+  <section aria-labelledby="what-h">
+    <div class="wrap bz-sec">
+      <div class="bz-head rv"><h2 id="what-h">What we do</h2><p>One small team for the product, the brand and the decisions around them.</p></div>
+      <div class="bz-cards">
+        {services.map((s, i) => <article class="rv" style={delay(i % 3)}><span class="bz-rule" aria-hidden="true"></span><h3>{s.t}</h3><p>{s.x}</p></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="bz-gray" aria-labelledby="disc-h">
+    <div class="wrap bz-sec">
+      <div class="bz-head rv"><h2 id="disc-h">Start with discovery</h2><p>A fixed-price sprint, scoped to the problem and usually one to three weeks. We run a few at a time, so each one gets our full attention.</p></div>
+      <div class="bz-two">
+        {sprints.map((s, i) => <article class="bz-box rv" style={delay(i)}><h3>{s.t}</h3><p>{s.x}</p><ul class="bz-chk">{s.items.map((x) => <li>{x}</li>)}</ul></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="bz-dark" aria-labelledby="eggz-h">
+    <div class="wrap bz-sec">
+      <p class="eyebrow-xl bz-feat-k">Featured story</p>
+      <div class="bz-feat">
+        <div class="bz-feat-t">
+          <h2 id="eggz-h">Eggz: a social investing app, and the business around it</h2>
+          <p>Friends and family give into a child's or adult's investment account. We created the brand, built the whole product, and helped run the business that had to exist around it.</p>
+          <div class="bz-two">
+            <div><h3>What we built</h3><ul class="bz-chk">{built.map((x) => <li>{x}</li>)}</ul></div>
+            <div><h3>The business around it</h3><ul class="bz-chk">{business.map((x) => <li>{x}</li>)}</ul></div>
+          </div>
+          <p class="bz-strong">From an idea to ready to launch.</p>
+          <div class="bz-acts">
+            <a class="go-lk" href="/work/eggz/"><span class="circ" aria-hidden="true"><Icon name="arrow-right" stroke={1.5} /></span><span class="x">Read the Eggz story</span></a>
+            <a class="go-lk" href="https://myeggz.com/"><span class="circ" aria-hidden="true"><Icon name="arrow-right" stroke={1.5} /></span><span class="x">Visit Eggz<span class="sr-only"> (external site)</span></span></a>
+          </div>
+        </div>
+        <div class="bz-shot rv"><Pic src={eggz} alt="The Eggz homepage: For real life, not Wall St. Simple investing for real people." widths={[640, 1280]} /></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="range-h">
+    <div class="wrap bz-sec">
+      <div class="bz-head rv"><h2 id="range-h">New industry, same discipline</h2><p>We have built for investing, banking, bond analytics, education, cybersecurity and national research computing. We learn your domain quickly, and we work alongside the specialists you already rely on rather than around them.</p></div>
+      <div class="bz-two">
+        <div class="rv"><h3>Used to shared systems</h3><p>For ACCESS and Connect.CI, we build inside a system shared by NSF, universities and other funded teams, each owning its own piece. Thirteen communities run on the platform we maintain.</p></div>
+        <div class="rv" style={delay(1)}><h3>Built on what already works</h3><p>Not everything should be custom. We build the parts that make your business different on top of the platforms and vendors that already do the rest well, and you keep your data and accounts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bz-gray" aria-labelledby="more-h">
+    <div class="wrap bz-sec">
+      <h2 id="more-h">More companies we have built with</h2>
+      <ul class="bz-more">
+        {more.map((m, i) => (
+          <li class="rv" style={delay(i)}>
+            <div class="bz-th"><Pic src={m.img} alt="" sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 280px" widths={[280, 560, 840]} /></div>
+            <h3>{m.href ? <a class="ul-lk" href={m.href}>{m.n}</a> : m.n}</h3>
+            <p>{m.x}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="how-h">
+    <div class="wrap bz-sec">
+      <h2 id="how-h">How we work with you</h2>
+      <ol class="bz-steps">
+        {steps.map((s, i) => <li class="bz-box rv" style={delay(i)}><span class="bz-n" aria-hidden="true">0{i + 1}</span><h3>{s.t}</h3><p>{s.x}</p></li>)}
+      </ol>
+    </div>
+  </section>
+
+  <CtaBand title="Tell us where you are" body="What you are building, what you already run and what is in the way. We will tell you honestly whether we are the right fit." button="Talk to us" href="/contact/?audience=startup" />
+  </div>
+</Base>
+<style is:global>
+  .bz .btn,.bz .go-lk,.bz .ul-lk{--accent:#ef4326}
+  .bz .eyebrow-xl{color:#ef4326}
+  .bz-hero{padding-top:80px;padding-bottom:88px;display:flex;align-items:center;justify-content:space-between;gap:64px}
+  .bz-intro{display:flex;flex-direction:column;align-items:flex-start;gap:20px;min-width:0;max-width:780px}
+  .bz-lead{margin:0;color:#c8c8c8;max-width:760px;font-size:clamp(20px,2.4vw,24px);line-height:1.45}
+  .bz-acts{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:12px}
+  .bz-icon{flex:none;display:block}
+  .bz-sec{padding-top:80px;padding-bottom:80px;display:flex;flex-direction:column;gap:40px}
+  .bz-gray{background:#f4f4f4}
+  .bz-dark{background:#111111;color:#ffffff}
+  .bz section h2{margin:0;font-weight:700;font-size:clamp(28px,4vw,36px);line-height:1.15}
+  .bz section h3{margin:0;font-weight:700;font-size:26px;line-height:1.2}
+  .bz-sec p:not(.eyebrow-xl){margin:0;color:#595959}
+  .bz-sec h3+p{margin-top:8px!important}
+  .bz-head{display:flex;flex-direction:column;gap:12px;max-width:760px}
+  .bz-cards,.bz-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px}
+  .bz-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+  .bz-steps,.bz-more{margin:0;padding:0;list-style:none}
+  .bz-rule{display:block;width:48px;height:6px;background:#ef4326;margin-bottom:12px}
+  .bz-box{display:flex;flex-direction:column;gap:8px;padding:28px 28px 32px;border:4px solid #ef4326;background:#ffffff}
+  .bz-box .bz-chk{margin-top:8px}
+  .bz-n{font-weight:700;font-size:48px;line-height:1}
+  .bz-chk{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+  .bz-chk li{position:relative;padding-left:26px}
+  .bz-chk li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:#ef4326}
+  .bz .bz-feat-k{font-size:28px}
+  .bz-feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:start}
+  .bz-feat-t{display:flex;flex-direction:column;gap:24px}
+  .bz-dark .bz-sec p:not(.eyebrow-xl){color:#c8c8c8}
+  .bz-dark .bz-sec p.bz-strong{color:#ffffff;font-size:20px;font-weight:700;line-height:1.35}
+  .bz-dark h3{font-size:20px!important}
+  .bz-dark .bz-two h3{margin-bottom:12px}
+  .bz-dark .bz-chk{font-size:16px}
+  .bz-dark .go-lk{color:#ffffff}
+  .bz-dark .go-lk:hover{color:#ffffff}
+  .bz-dark .go-lk:hover .circ{color:#111111}
+  .bz-shot{border:1px solid #ef4326}
+  .bz-shot img{display:block;width:100%;height:auto}
+  .bz-more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px}
+  .bz-more h3{font-size:22px!important;padding-top:16px;border-top:6px solid #ef4326}
+  .bz-more p{font-size:16px}
+  .bz-th{aspect-ratio:16 / 10;overflow:hidden;background:#f4f4f4;border:1px solid #d6d6d6;border-bottom:0}
+  .bz-th img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+  .bz-bar{transform-box:fill-box;transform-origin:bottom}
+  .bz-fizz circle{transform-box:fill-box;transform-origin:center}
+  @media (prefers-reduced-motion:no-preference){
+    .bz-bar{animation:bzGrow .9s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--d)}
+    .bz-fizz circle{animation:bzPop .5s cubic-bezier(.16,1,.3,1) both 1s}
+    .bz-fizz circle:nth-child(2){animation-delay:1.15s}
+    .bz-fizz circle:nth-child(3){animation-delay:1.3s}
+  }
+  @keyframes bzGrow{from{transform:scaleY(0)}to{transform:none}}
+  @keyframes bzPop{from{transform:scale(0)}to{transform:none}}
+  @media (max-width:900px){.bz-cards,.bz-more{grid-template-columns:repeat(2,minmax(0,1fr))}.bz-two,.bz-steps,.bz-feat{grid-template-columns:minmax(0,1fr)}}
+  @media (max-width:760px){.bz-hero{flex-direction:column;align-items:flex-start;gap:40px}.bz-icon{width:170px;height:170px}}
+  @media (max-width:560px){.bz-cards,.bz-more{grid-template-columns:minmax(0,1fr)}.bz-sec{padding-top:56px;padding-bottom:56px}}
+</style>

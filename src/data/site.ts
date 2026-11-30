@@ -6,6 +6,7 @@ export const site = {
   services: [
     { label: 'AI agents and integrations', href: '/services/ai-agents/' },
     { label: 'Connect.CI platform', href: '/connect-ci/' },
+    { label: 'Build your business', href: '/build-your-business/' },
   ],
   nav: [
     { label: 'Case stories', href: '/work/' },

@@ -109,3 +109,39 @@ a.fig-link:focus-visible{outline:3px solid #111111;outline-offset:3px}
 .chk-lk:hover .x,.chk-lk:focus-visible .x{background-size:100% 4px}
 @media (prefers-reduced-motion:reduce){.chk-lk .x{transition:none}}
 .chk-note{padding-left:54px;margin-top:-6px;color:#595959}
+
+/* Startup stories: red accents and a lighter red goal band (black text on it is 6.27:1). */
+.case-startups .kicker,.case-startups .cs-h1{color:#ef4326}
+.case-startups .chips li,.case-startups .chap b,.case-startups .shotx,.case-startups .ph,.case-startups .paper{border-color:#ef4326}
+.case-startups .goal .chap b,.case-startups .goal .shotx{border-color:#111111}
+.case-startups .go-lk,.case-startups .btn{--accent:#ef4326}
+.case-startups .ch-row+.ch-row::before{background:repeating-linear-gradient(90deg,#ef4326 0 6px,transparent 6px 18px)}
+.case-startups .bul li::before{background:#ef4326}
+.case-startups .story a{text-decoration-color:#ef4326}
+.case-startups .ch-fig figcaption{font-weight:600;color:#111111}
+/* Diagrams */
+.art{display:block;aspect-ratio:16 / 10;background:#f4f4f4;border:1px solid #ef4326}
+.art svg{display:block;width:100%;height:100%}
+.cv-bar,.cv-mark{transform-box:fill-box}
+.cv-bar{transform-origin:left center}.cv-mark{transform-origin:center}
+@media (prefers-reduced-motion:no-preference){
+html.mo .cv-bar{animation:cvGrow .7s cubic-bezier(.16,1,.3,1) both paused;animation-delay:var(--d)}
+html.mo .cv-mark{animation:cvPop .45s cubic-bezier(.16,1,.3,1) both paused;animation-delay:var(--d)}
+html.mo .art.in .cv-bar,html.mo .art.in .cv-mark{animation-play-state:running}
+}
+@keyframes cvGrow{from{transform:scaleX(0)}to{transform:none}}
+@keyframes cvPop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+/* Cut-out images: no frame */
+.shotx.shot-bare{border:0;background:none}
+/* Tilted pair: each settles into its tilt once, the second just behind the first */
+.tilted{position:relative;aspect-ratio:1 / 1.02}
+.tilted a{position:absolute;width:64%;display:block;cursor:zoom-in;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.tilted a img{display:block;width:100%;height:auto}
+.tilted a:nth-child(1){left:3%;top:3%;transform:rotate(-4deg)}
+.tilted a:nth-child(2){right:3%;bottom:3%;transform:rotate(3deg)}
+@media (prefers-reduced-motion:no-preference){
+html.mo .tilted a{transition:transform .7s cubic-bezier(.16,1,.3,1)}
+html.mo .tilted a:nth-child(2){transition-delay:.18s}
+html.mo .tilted:not(.in) a:nth-child(1){transform:translate(-10px,14px)}
+html.mo .tilted:not(.in) a:nth-child(2){transform:translate(10px,18px)}
+}

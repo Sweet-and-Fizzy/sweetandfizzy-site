@@ -7,7 +7,7 @@ hero:
   lead: "And we bring the same care to startups, and to museums, nonprofits and other businesses with a story to tell."
   doors:
     - { n: "01", href: "#research", color: blue, title: Research computing, text: "Community platforms and AI tools that connect researchers to people, answers and computing." }
-    - { n: "02", href: "#startups", color: orange, title: Startups, text: "Discovery sprints, product design and software to get your idea off the ground." }
+    - { n: "02", href: "#startups", color: orange, title: Startups, text: "Discovery sprints, product design and software to launch your idea or grow what you already run." }
     - { n: "03", href: "#websites", color: yellow, title: Websites & branding, text: "Websites, logos and brands for organizations with a story to tell, kept fast and safe after launch." }
 areas:
   - id: research
@@ -45,23 +45,24 @@ areas:
     n: "02"
     color: orange
     title: Startups
-    lead: Founders bring us ideas in fintech, education and beyond, and we help them ship.
+    lead: Founders and growing companies bring us ideas in fintech, education and beyond, and we help them ship and grow.
     facts:
-      - "Discovery sprints from $3,500"
+      - "Fixed-price discovery sprints"
       - "From a first sketch to launch"
       - "Technical leadership"
     offers:
-      - { title: One or three week discovery sprint, body: "Hands-on sessions sharpen your idea into an MVP scope, so you know what to build first. You leave with a plan, designs, and a budget and timeline you can show investors." }
+      - { title: "Discovery sprint, one to three weeks", body: "Hands-on sessions sharpen your idea into an MVP scope, or map a product you already run and what to build next. You leave with a plan, designs, and a budget and timeline you can show investors." }
       - { title: Software design and development, body: "We design and build your web and mobile apps, with AI features where they help, from the first version to launch. After launch, we stay on for support and improvements." }
       - { title: Technical and product leadership, body: "We can help with your business decisions, from roadmaps and hiring to investor and board updates. We step in as fractional technical and product leadership until you are ready to hire a full-time CTO." }
-    cta: { label: Tell us about your startup, href: /contact/?audience=startup }
+    cta: { label: Tell us about your business, href: /contact/?audience=startup }
+    secondary: { label: Build your business, href: /build-your-business/ }
     workTitle: Some of our startup work
     work:
-      - { name: Eggz, line: "A social investing app for everyday investors. We designed and built it, and helped lead the company.", image: ../../assets/home/eggz.jpg }
-      - { name: Jemurai, line: "A friendly brand for a developer-focused cybersecurity firm, with content strategy, a WordPress site, campaigns and product work.", image: ../../assets/home/jemurai.jpg }
+      - { name: Eggz, line: "A social investing app for families and friends. We created the brand, built the app, and helped run the business around it.", image: ../../assets/work/eggz-website.jpg, href: /work/eggz/ }
+      - { name: Corvid Partners, line: "Accurate bond calculations, on a platform the client can run.", image: ../../assets/home/corvid.jpg, href: /work/corvid-partners/ }
     more:
       - { name: BankTell, line: "A bank finder for businesses that maps nearby banks and requests quotes", image: ../../assets/home/banktell.jpg }
-      - { name: Corvid Partners, line: "Bond yield calculations on QuantLib, checked against Bloomberg conventions", image: ../../assets/home/corvid.jpg }
+      - { name: Jemurai, line: "A friendly brand for a developer-focused cybersecurity firm, with content strategy, a WordPress site, campaigns and product work.", image: ../../assets/home/jemurai.jpg }
       - { name: Reading Success Lab, line: "Online reading screening and practice from 17 years of UMass research", image: ../../assets/home/rsl.jpg, href: "https://readingsuccesslab.com" }
   - id: websites
     n: "03"
