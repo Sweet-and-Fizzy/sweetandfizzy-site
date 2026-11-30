@@ -35,7 +35,7 @@ goal:
   title: The goal
   body: |-
     **Numbers traders will believe.** Corvid turns public bond trades into yields, prices and indices for corporate bonds. Traders check everything against Bloomberg, so Corvid's numbers have to match it, and Corvid has to be able to show where each one came from.
-  pull: "Every number has to hold up."
+  pull: "Every number has to hold up, whether a trader is checking it against Bloomberg or asking where it came from."
 chapters:
   - level: 2
     icon: "{ }"
