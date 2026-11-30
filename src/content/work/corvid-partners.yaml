@@ -1,0 +1,94 @@
+# Case story copy, from its board. Edit text freely; bracketed [PLACEHOLDERS] block launch.
+name: Corvid Partners
+title: "Accurate bond calculations, on a platform the client can run"
+description: "How we helped Corvid Partners build accurate bond calculations, with the checks and guidelines that let the client run the platform."
+order: 6
+area: startups
+phase: 1
+card:
+  line: "Accurate bond calculations, on a platform the client can run."
+  image:
+    src: ../../assets/home/corvid.jpg
+    alt: "The Corvid Partners bond yield calculator"
+link:
+  href: https://corvidpartners.com/
+  label: Visit corvidpartners.com
+heroImage:
+  src: ../../assets/work/corvid-logo.webp
+  alt: Corvid Partners
+did:
+  - Technical leadership
+  - Financial calculations
+  - Data pipelines
+  - Quality checks
+  - AWS
+  - Building with AI
+facts:
+  - k: Client
+    v: Corvid Partners
+  - k: Platform
+    v: Python and AWS
+  - k: Our role
+    v: Fractional technical leadership
+goal:
+  icon: "?"
+  title: The goal
+  body: |-
+    **Numbers traders will believe.** Corvid turns public bond trades into yields, prices and indices for corporate bonds. Traders check everything against Bloomberg, so Corvid's numbers have to match it, and Corvid has to be able to show where each one came from.
+  pull: "Every number has to hold up."
+chapters:
+  - level: 2
+    icon: "{ }"
+    title: Our approach
+    body: |-
+      **Guardrails first, then the keys.** We built the first version and set up the checks that keep the numbers right. Now Corvid builds day to day, and we stay on as fractional technical leadership: taking on the larger pieces, reviewing changes to the math, and auditing the work.
+  - level: 3
+    title: The first version
+    body: |-
+      We built the first version of Corvid's yield calculator and the processing on AWS that runs it across the whole bond database. We started with plain fixed-rate bonds, then took on callable bonds, which is where most of the hard cases are.
+
+      Matching Bloomberg sounds simple, but Bloomberg has its own way of handling dates and odd cases, and each one has to be found and matched. Getting that right early is what everything else at Corvid is built on.
+    figures:
+      - caption: "A callable bond can end on any of several dates, and the yield depends on which one."
+        art: bonds
+  - level: 3
+    title: Checks that keep the numbers right
+    body: |-
+      Once the calculator worked, the risk was that a later change would quietly make it worse. We set up checks against thousands of Bloomberg results that run on every change, so nothing that lowers the match rate can go in.
+
+      Every number also keeps a record of the trade it came from and the version of the code that calculated it. If a mistake turns up, Corvid can find every number it touched and recalculate them.
+    figures:
+      - caption: "Every change is checked against Bloomberg. A result that stops matching blocks the change."
+        art: checks
+  - level: 3
+    title: Handing over the keys
+    body: |-
+      One of Corvid's founders now does most of the building, working with AI. They can try things without worrying about breaking what works: the checks above catch mistakes, the AI has clear guidelines to follow, and any change to the math gets a closer review before it goes in.
+
+      We stay on as fractional technical leadership. We take on the larger pieces, such as the system for loading years of trade history, and we audit the work from time to time to make sure nothing has slipped.
+    figures:
+      - caption: "Corvid builds, we review and audit, and the checks run underneath both."
+        art: review
+today:
+  icon: "!"
+  title: Where it is today
+  body: |-
+    Corvid's calculator is in production and covers the main types of corporate bond. Corvid is building its pricing and analytics on top of it, and the platform is Corvid's to keep building, with us to call on for the hard parts.
+results: []
+links:
+  title: Check the work
+  items:
+    - href: https://corvidpartners.com/
+      label: corvidpartners.com
+      note: "Corvid's website"
+prev:
+  href: /work/eggz/
+  label: Eggz
+next:
+  href: /work/
+  label: All case stories
+cta:
+  title: "Want to own your platform?"
+  body: Tell us where you are and what is in the way.
+  button: Talk to us
+  href: /contact/?audience=startup

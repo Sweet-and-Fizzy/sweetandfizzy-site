@@ -20,7 +20,7 @@ test('live project tiles on the homepage link to their sites', { skip: !built },
 });
 
 test('case study figures open their full-size image', { skip: !built }, () => {
-  for (const s of ['access-support', 'access-ai-assistant', 'open-ondemand', 'mghpcc']) {
+  for (const s of ['access-support', 'access-ai-assistant', 'open-ondemand', 'mghpcc', 'eggz', 'corvid-partners']) {
     const h = read(`dist/work/${s}/index.html`);
     for (const fig of h.match(/<figure class="ch-fig"[\s\S]*?<\/figure>/g) || []) {
       if (!/<img/.test(fig)) continue;

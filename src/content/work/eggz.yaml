@@ -1,0 +1,113 @@
+# Case story copy, from its board. Edit text freely; bracketed [PLACEHOLDERS] block launch.
+name: Eggz
+title: "Building a social investing app, and the company around it"
+description: "How we helped Eggz go from an idea to a company ready to launch: the brand, the social investing app, the business around it and the ads."
+order: 5
+area: startups
+phase: 1
+card:
+  line: "A social investing app for families and friends, and the company around it."
+  image:
+    src: ../../assets/work/eggz-website.jpg
+    alt: "The Eggz social investing app"
+link:
+  href: https://myeggz.com/
+  label: Visit myeggz.com
+heroArt: eggz
+did:
+  - Brand
+  - Product design
+  - Web app development
+  - Payments
+  - Financial model
+  - Client agreements
+  - Partnerships
+  - Launch planning
+  - Marketing and ads
+facts:
+  - k: Client
+    v: Eggz
+  - k: Platform
+    v: Nuxt and Supabase
+  - k: Our role
+    v: Product team and fractional leadership
+goal:
+  icon: "?"
+  title: The goal
+  body: |-
+    **Investing the family can join.** Eggz lets friends and family give money into a child's or adult's investment account, as easily as sending a gift. To get there, we had to find a solution that worked as a product and a business, connect the technology partners and services behind it, navigate compliance, and make it all seamless and simple.
+  pull: "Make investing social and accessible."
+chapters:
+  - level: 2
+    icon: "{ }"
+    title: Our approach
+    body: |-
+      **From an idea to a company ready to launch.** Eggz needed more than an app. We worked alongside its founder to create the brand, design and build the product, connect its financial partners, and shape the business behind it.
+  - level: 3
+    title: The brand
+    body: |-
+      Most investing apps look like trading floors. Eggz is for families, so it needed to feel warm and simple, and to talk like a person rather than a bank. Lissie designed the brand and every screen of the app.
+
+      For a new financial company, looking trustworthy is half the battle. Parents have to feel safe handing it their money, and partners have to see a real company. The brand had to do both without turning into another bank.
+    figures:
+      - caption: "The Eggz website"
+        image:
+          src: ../../assets/work/eggz-website.jpg
+          alt: "The Eggz homepage: For real life, not Wall St. Simple investing for real people. No suits, no bull."
+  - level: 3
+    title: The app
+    body: |-
+      We designed and built the whole app. Someone starts an Egg for a goal or a child, invites family and friends, and every gift gets invested. Making that feel simple was the hard part, because behind it the money passes through four financial companies, and we built the connections between them.
+
+      It's built to the standard Eggz's brokerage and payments partners expect, which is a big part of why they said yes, and it's ready to grow as families join.
+    figures:
+      - caption: "Eggz for every occasion (sample events shown)"
+        image:
+          src: ../../assets/work/eggz-app-phones.jpg
+          alt: "Two Eggz phone screens: an Egg page with a Contribute button, and a grid of sample events, including a wedding, a graduation and birthdays."
+        bare: true
+  - level: 3
+    title: The business around it
+    body: |-
+      We also worked on the company itself, with its founder: the financial model and pricing, the agreements and policies a regulated company needs, bringing its financial partners on board, and planning the launch and the conversations with investors.
+    figures:
+      - caption: "Built for the whole family"
+        image:
+          src: ../../assets/work/eggz-family.jpg
+          alt: "A smiling family of three generations, with grandparents, parents and two boys, gathered in a kitchen."
+  - level: 3
+    title: Getting the word out
+    body: |-
+      We run Eggz's marketing: the website, the campaigns and the ads that are building an audience ahead of launch. Marketing an investment product comes with rules, and we work within them.
+
+      Because the same team builds the product and runs the marketing, what we learn from a campaign goes straight back into the website and the app. Nothing gets lost handing work between an agency and a development shop.
+    figures:
+      - caption: "Ads from the Eggz campaign"
+        tilted:
+          - src: ../../assets/work/eggz-ad-party.webp
+            alt: "Eggz ad: Bring the egg to the party. Show up for their future."
+          - src: ../../assets/work/eggz-ad-no-bull.webp
+            alt: "Eggz ad: No suits. No bull. Start your own egg."
+today:
+  icon: "!"
+  title: Where it is today
+  body: |-
+    Eggz is ready to launch: the app is built, the company's paperwork is drafted, and three financial partners are on board.
+results: []
+links:
+  title: Check the work
+  items:
+    - href: https://myeggz.com/
+      label: myeggz.com
+      note: "The Eggz website"
+prev:
+  href: /work/
+  label: All case stories
+next:
+  href: /work/corvid-partners/
+  label: "Next: Corvid Partners"
+cta:
+  title: "Building something like this?"
+  body: Tell us where you are and what is in the way.
+  button: Talk to us
+  href: /contact/?audience=startup

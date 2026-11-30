@@ -10,6 +10,12 @@ const figure = (image: any) => obj({
   process: obj({ steps: z.array(z.string()), loop: z.string().optional() }).optional(),
   image: obj({ src: image(), alt: z.string() }).optional(),
   placeholder: z.string().optional(),
+  // A diagram from CorvidArt.astro.
+  art: z.enum(['bonds', 'checks', 'review']).optional(),
+  // Two overlapping, slightly tilted images that settle into place.
+  tilted: z.array(obj({ src: image(), alt: z.string() })).length(2).optional(),
+  // A cut-out image shown whole, without the frame.
+  bare: z.boolean().optional(),
 });
 
 const work = defineCollection({
@@ -19,6 +25,8 @@ const work = defineCollection({
     title: z.string(),
     description: z.string().default(''),
     order: z.number(),
+    area: z.enum(['research', 'startups']).default('research'),
+    heroArt: z.enum(['eggz']).optional(),
     phase: z.union([z.literal(1), z.literal(2)]),
     card: obj({ line: z.string(), image: obj({ src: image(), alt: z.string() }).optional() }).optional(),
     link: obj({ href: z.string().url(), label: z.string() }).optional(),

@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 
-const slugs = ['access-support', 'access-ai-assistant', 'open-ondemand', 'mghpcc'];
+const startups = ['eggz', 'corvid-partners'];
+const slugs = ['access-support', 'access-ai-assistant', 'open-ondemand', 'mghpcc', ...startups];
 const page = (s) => `dist/work/${s}/index.html`;
 const built = existsSync('dist/index.html');
 
@@ -20,7 +21,7 @@ test('every figure without an image renders the labelled placeholder, never an e
   for (const s of slugs) {
     const d = parse(readFileSync(`src/content/work/${s}.yaml`, 'utf8'));
     const figs = [...d.chapters.flatMap((c) => c.figures || []), ...(d.today.figures || [])];
-    const missing = figs.filter((f) => !f.image && !f.chart && !f.process).length;
+    const missing = figs.filter((f) => !f.image && !f.process && !f.art && !f.tilted).length;
     const html = readFileSync(page(s), 'utf8');
     assert.equal((html.match(/class="ph"/g) || []).length, missing, s);
     assert.equal(/<img[^>]*src=""/.test(html), false, s);
@@ -38,17 +39,17 @@ test('every case study image has alt text', { skip: !built }, () => {
   }
 });
 
-test('case stories landing lists exactly the four Phase 1 case studies in order', { skip: !built }, () => {
+test('case stories landing lists exactly the six Phase 1 case studies in order', { skip: !built }, () => {
   const html = readFileSync('dist/work/index.html', 'utf8');
   const hrefs = [...html.matchAll(/<a class="cs[^"]*" href="(\/work\/[^"]+\/)"/g)].map((m) => m[1]);
   assert.deepEqual(hrefs, slugs.map((s) => `/work/${s}/`));
 });
 
-test('case breadcrumbs link both Case stories and Research computing', { skip: !built }, () => {
+test('case breadcrumbs link both Case stories and the area of the site', { skip: !built }, () => {
   for (const s of slugs) {
     const crumb = readFileSync(page(s), 'utf8').match(/<nav aria-label="Breadcrumb"[\s\S]*?<\/nav>/)[0];
     assert.match(crumb, /href="\/work\/"/, s);
-    assert.match(crumb, /<a[^>]*href="\/#research"[^>]*>Research computing<\/a>/, s);
+    assert.match(crumb, startups.includes(s) ? /<a[^>]*href="\/#startups"[^>]*>Startups<\/a>/ : /<a[^>]*href="\/#research"[^>]*>Research computing<\/a>/, s);
   }
 });
 
@@ -72,4 +73,21 @@ test('the AI Where it is today section shows the widget beside its text', { skip
   assert.match(goal, /class="ch-row"/);
   assert.match(goal, /ACCESS Q&amp;A widget|ACCESS Q&A widget/);
   assert.match(goal, /<img[^>]*alt="The ACCESS Q(&amp;|&#38;)A widget/);
+});
+
+test('startup stories send readers to the startup contact form, with the Build your business link', { skip: !built }, () => {
+  for (const s of startups) {
+    const html = readFileSync(page(s), 'utf8');
+    assert.match(html, /href="\/contact\/\?audience=startup"/, s);
+    assert.match(html, /<main[\s\S]*href="\/build-your-business\/"[\s\S]*<\/main>/, s);
+  }
+});
+
+test('startup prices are gone from the homepage and the contact page', { skip: !built }, () => {
+  for (const p of ['dist/index.html', 'dist/contact/index.html', 'dist/build-your-business/index.html']) assert.doesNotMatch(readFileSync(p, 'utf8'), /\$(3|9),500/, p);
+});
+
+test('the homepage links both startup stories and the Build your business page', { skip: !built }, () => {
+  const html = readFileSync('dist/index.html', 'utf8').match(/<main[\s\S]*<\/main>/)[0];
+  for (const h of ['/work/eggz/', '/work/corvid-partners/', '/build-your-business/']) assert.ok(html.includes(`href="${h}"`), h);
 });

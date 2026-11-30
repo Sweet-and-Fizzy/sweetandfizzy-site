@@ -73,6 +73,7 @@ test.describe('Services dropdown at 1280px', () => {
     await page.keyboard.press('Tab');
     await page.keyboard.press('Tab');
     await page.keyboard.press('Tab');
+    await page.keyboard.press('Tab');
     await expect(btn).toHaveAttribute('aria-expanded', 'false');
     await expect(page.locator('#services-menu')).toBeHidden();
   });

@@ -87,11 +87,11 @@
   status = 301
 [[redirects]]
   from = "/eggz-social-investing-platform/"
-  to = "/#startups"
+  to = "/work/eggz/"
   status = 301
 [[redirects]]
   from = "/corvid-partners/"
-  to = "/#startups"
+  to = "/work/corvid-partners/"
   status = 301
 [[redirects]]
   from = "/clients/"

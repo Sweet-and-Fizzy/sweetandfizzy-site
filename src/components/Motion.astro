@@ -1,5 +1,5 @@
 <script is:inline>
-  // Reveals .rv and .grow elements as they scroll into view. Inline (not a
+  // Reveals .rv, .grow and .settle elements as they scroll into view. Inline (not a
   // deferred module) so it starts as soon as the page is parsed.
   (function (d) {
     if (!d.classList.contains('mo')) return;
@@ -10,7 +10,7 @@
     }, { rootMargin: '0px 0px -10% 0px', threshold: 0 });
     var vh = window.innerHeight;
     var onScreen = [];
-    document.querySelectorAll('.rv, .grow').forEach(function (el) {
+    document.querySelectorAll('.rv, .grow, .settle').forEach(function (el) {
       // On screen at load: reveal on the next frame so it eases in from the first paint.
       if (el.getBoundingClientRect().top < vh * 0.9) onScreen.push(el); else io.observe(el);
     });

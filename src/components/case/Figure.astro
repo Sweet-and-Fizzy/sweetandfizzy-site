@@ -1,7 +1,8 @@
 ---
 import Pic from '../Pic.astro';
+import CorvidArt from './CorvidArt.astro';
 import { mdInline } from '../../lib/md';
-interface Props { fig: { caption: string; wide?: boolean; image?: { src?: any; alt: string }; placeholder?: string; process?: { steps: string[]; loop?: string } } }
+interface Props { fig: { caption: string; wide?: boolean; image?: { src?: any; alt: string }; placeholder?: string; process?: { steps: string[]; loop?: string }; art?: string; bare?: boolean; tilted?: { src?: any; alt: string }[] } }
 const { fig } = Astro.props;
 // Wide images (16:10 or wider) show whole; only taller screenshots are cropped to the frame, from the top.
 const whole = !!fig.image?.src?.width && fig.image.src.width / fig.image.src.height >= 1.59;
@@ -12,8 +13,13 @@ const whole = !!fig.image?.src?.width && fig.image.src.width / fig.image.src.hei
       <ol class="process">{fig.process.steps.map((st) => <li><span class="pn" aria-hidden="true"></span><span>{st}</span></li>)}</ol>
       {fig.process.loop && <p class="process-loop"><span aria-hidden="true">↺</span> {fig.process.loop}</p>}
     </div>
+  ) : fig.art ? <CorvidArt name={fig.art} />
+  : fig.tilted ? (
+    <div class="tilted settle">
+      {fig.tilted.map((im) => <a class="zoom" href={im.src.src}><Pic src={im.src} alt={im.alt} sizes="(max-width: 860px) 64vw, 300px" widths={[320, 640, 900]} /><span class="sr-only"> (open full size)</span></a>)}
+    </div>
   ) : fig.image?.src
-    ? <a class:list={['shotx', 'fig-link', 'zoom', { 'shot-wide': fig.wide, 'shot-whole': whole && !fig.wide }]} href={fig.image.src.src}><Pic src={fig.image.src} alt={fig.image.alt} sizes={fig.wide ? '(max-width: 1200px) 100vw, 1152px' : undefined} widths={fig.wide ? [800, 1600, 2160] : undefined} /><span class="sr-only"> (open full size)</span></a>
+    ? <a class:list={['shotx', 'fig-link', 'zoom', { 'shot-wide': fig.wide, 'shot-whole': (whole && !fig.wide) || fig.bare, 'shot-bare': fig.bare }]} href={fig.image.src.src}><Pic src={fig.image.src} alt={fig.image.alt} sizes={fig.wide ? '(max-width: 1200px) 100vw, 1152px' : undefined} widths={fig.wide ? [800, 1600, 2160] : undefined} /><span class="sr-only"> (open full size)</span></a>
     : <div class="ph">{fig.placeholder ?? '[SCREENSHOT]'}</div>}
   {fig.caption && <figcaption set:html={mdInline(fig.caption)} />}
 </figure>

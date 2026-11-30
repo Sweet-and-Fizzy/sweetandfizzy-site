@@ -5,7 +5,8 @@ import Figure from '../../components/case/Figure.astro';
 import Story from '../../components/case/Story.astro';
 import CtaBand from '../../components/sections/CtaBand.astro';
 import '../../styles/case.css';
-import { getPhase1Work, type Work } from '../../data/work';
+import EggzLogo from '../../components/case/EggzLogo.astro';
+import { areas, getPhase1Work, type Work } from '../../data/work';
 import { slugify } from '../../lib/slug';
 
 export async function getStaticPaths() {
@@ -15,13 +16,15 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props as { entry: Work };
 const d = entry.data;
+const area = areas[d.area];
 const barColors = ['#5abdff', '#ef4326', '#fcee21'];
 const description = d.description || `${d.name}: ${d.title}. A Sweet & Fizzy Digital case story.`;
 ---
 <Base title={`${d.name} case story`} description={description}>
+  <div class={`case-${d.area}`}>
   <section aria-labelledby="cs-title" style="background: #111111; color: #ffffff">
     <div class="wrap" style="padding-top: 48px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 40px">
-      <nav aria-label="Breadcrumb" class="crumbs"><a class="lk lk-light" href="/work/">Case stories</a>&nbsp;/ <a class="lk lk-light" href="/#research">Research computing</a>&nbsp;/ <b aria-current="page">{d.name}</b></nav>
+      <nav aria-label="Breadcrumb" class="crumbs"><a class="lk lk-light" href="/work/">Case stories</a>&nbsp;/ <a class="lk lk-light" href={area.href}>{area.label}</a>&nbsp;/ <b aria-current="page">{d.name}</b></nav>
       <div class="cs-hero">
         <div style="display: flex; flex-direction: column; gap: 20px; min-width: 0">
           <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
@@ -33,7 +36,7 @@ const description = d.description || `${d.name}: ${d.title}. A Sweet & Fizzy Dig
             {d.did.map((x) => <li>{x}</li>)}
           </ul>
         </div>
-        {(d.link || d.heroImage) && (
+        {(d.link || d.heroImage || d.heroArt) && (
           <figure style="margin: 0; display: flex; flex-direction: column; gap: 20px; min-width: 0">
             {d.link && (
               <a class="go-lk" href={d.link.href} style="color: #ffffff; align-self: flex-end; flex-direction: row-reverse">
@@ -45,6 +48,7 @@ const description = d.description || `${d.name}: ${d.title}. A Sweet & Fizzy Dig
                 <span class="circ" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></span><span class="x">{d.link2.label}</span>
               </a>
             )}
+            {d.heroArt === 'eggz' && <EggzLogo />}
             {d.heroImage && (
               <div style="display: flex; align-items: center; justify-content: center; padding-top: 8px">
                 <Pic src={d.heroImage.src} alt={d.heroImage.alt} loading="eager" sizes="420px" widths={[420, 840]} style="display: block; width: 100%; max-width: 420px; height: auto" />
@@ -65,7 +69,7 @@ const description = d.description || `${d.name}: ${d.title}. A Sweet & Fizzy Dig
     </div>
   </section>
 
-  <section aria-labelledby="goal-title" class="goal" style="background: #5abdff">
+  <section aria-labelledby="goal-title" class="goal" style={`background: ${area.goal}`}>
     <div class="wrap" style="padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 56px">
       <div class:list={[{ 'ch-row': d.goal.figures.length > 0 }]}>
         <article class="story" style="max-width: 760px; margin: 0">
@@ -113,7 +117,7 @@ const description = d.description || `${d.name}: ${d.title}. A Sweet & Fizzy Dig
         </div>
         {d.today.figures.length > 0 && <div>{d.today.figures.map((f) => <Figure fig={f} />)}</div>}
       </div>
-      <div class="results">
+      {d.results.length > 0 && <div class="results">
         {d.results.map((r, i) => (
           <div style="display: flex; flex-direction: column; gap: 8px">
             <span aria-hidden="true" style={`display: block; width: 48px; height: 6px; margin-bottom: 8px; background: ${barColors[i % 3]}`}></span>
@@ -121,7 +125,7 @@ const description = d.description || `${d.name}: ${d.title}. A Sweet & Fizzy Dig
             <span style="font-size: 16px; color: #595959">{r.label}</span>
           </div>
         ))}
-      </div>
+      </div>}
       {(d.paper || d.links) && (
         <div class="paper-row">
           {d.paper && (
@@ -163,5 +167,6 @@ const description = d.description || `${d.name}: ${d.title}. A Sweet & Fizzy Dig
     </div>
   </section>
 
-  <CtaBand title={d.cta.title} body={d.cta.body} button={d.cta.button} href={d.cta.href} secondary={{ label: 'Planning a proposal?', href: '/planning-a-proposal/' }} />
+  <CtaBand title={d.cta.title} body={d.cta.body} button={d.cta.button} href={d.cta.href} secondary={area.secondary} />
+  </div>
 </Base>
