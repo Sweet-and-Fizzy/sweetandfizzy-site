@@ -61,10 +61,10 @@ chapters:
 
       It's built to the standard Eggz's brokerage and payments partners expect, which is a big part of why they said yes, and it's ready to grow as families join.
     figures:
-      - caption: "Eggz for every occasion (sample events shown)"
+      - caption: "Eggz for every occasion (sample Eggz and events shown)"
         image:
           src: ../../assets/work/eggz-app-phones.jpg
-          alt: "Two Eggz phone screens: an Egg page with a Contribute button, and a grid of sample events, including a wedding, a graduation and birthdays."
+          alt: "Two Eggz phone screens: a baby’s Egg with $860 raised from nine contributions and a Contribute button, and a grid of sample events, including a wedding, a graduation and birthdays."
         bare: true
   - level: 3
     title: The business around it
