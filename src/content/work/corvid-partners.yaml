@@ -11,7 +11,7 @@ card:
     src: ../../assets/home/corvid.jpg
     alt: "The Corvid Partners bond yield calculator"
 link:
-  href: https://corvidpartners.com/
+  href: https://www.corvidpartners.com/
   label: Visit corvidpartners.com
 heroImage:
   src: ../../assets/work/corvid-logo.webp
@@ -78,7 +78,7 @@ results: []
 links:
   title: Check the work
   items:
-    - href: https://corvidpartners.com/
+    - href: https://www.corvidpartners.com/
       label: corvidpartners.com
       note: "Corvid's website"
 prev:
