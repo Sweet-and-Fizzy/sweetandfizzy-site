@@ -4,23 +4,21 @@ interface Props { name: string }
 const { name } = Astro.props;
 ---
 <span class="art rv">
-{name === 'bonds' && (
+{name === 'together' && (
 <svg aria-hidden="true" viewBox="0 0 480 300">
-<path fill="#ef4326" d="M74 40h340v96H74z"></path><path fill="#ffffff" d="M60 26h340v96H60z"></path>
-<text x="80" y="52" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111">FIXED RATE</text>
-<rect class="cv-bar" x="80" y="86" width="280" height="4" fill="#111111" style="--d: .2s"></rect>
-<circle class="cv-mark" cx="120" cy="88" r="5" fill="#111111" style="--d: 0.50s"></circle><circle class="cv-mark" cx="160" cy="88" r="5" fill="#111111" style="--d: 0.56s"></circle><circle class="cv-mark" cx="200" cy="88" r="5" fill="#111111" style="--d: 0.62s"></circle><circle class="cv-mark" cx="240" cy="88" r="5" fill="#111111" style="--d: 0.68s"></circle><circle class="cv-mark" cx="280" cy="88" r="5" fill="#111111" style="--d: 0.74s"></circle><circle class="cv-mark" cx="320" cy="88" r="5" fill="#111111" style="--d: 0.80s"></circle>
-<rect class="cv-mark" x="358" y="74" width="28" height="28" fill="#111111" style="--d: .9s"></rect>
-<path fill="#ef4326" d="M74 168h340v110H74z"></path><path fill="#ffffff" d="M60 154h340v110H60z"></path>
-<text x="80" y="180" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111">CALLABLE</text>
-<rect class="cv-bar" x="80" y="236" width="280" height="4" fill="#111111" style="--d: 1s"></rect>
-<circle class="cv-mark" cx="120" cy="238" r="5" fill="#111111" style="--d: 1.30s"></circle><circle class="cv-mark" cx="160" cy="238" r="5" fill="#111111" style="--d: 1.36s"></circle><circle class="cv-mark" cx="200" cy="238" r="5" fill="#111111" style="--d: 1.42s"></circle><circle class="cv-mark" cx="240" cy="238" r="5" fill="#111111" style="--d: 1.48s"></circle><circle class="cv-mark" cx="280" cy="238" r="5" fill="#111111" style="--d: 1.54s"></circle><circle class="cv-mark" cx="320" cy="238" r="5" fill="#111111" style="--d: 1.60s"></circle>
-<rect class="cv-mark" x="358" y="224" width="28" height="28" fill="#111111" style="--d: 1.7s"></rect>
-<g stroke="#111111" stroke-width="3">
-<path class="cv-bar" d="M240 232V206" style="--d: 1.8s"></path><path class="cv-bar" d="M280 232V200" style="--d: 1.9s"></path><path class="cv-bar" d="M320 232V194" style="--d: 2s"></path></g>
-<circle class="cv-mark" cx="240" cy="200" r="10" fill="#5abdff" stroke="#111111" stroke-width="3" style="--d: 1.9s"></circle>
-<circle class="cv-mark" cx="280" cy="194" r="10" fill="#ef4326" stroke="#111111" stroke-width="3" style="--d: 2s"></circle>
-<circle class="cv-mark" cx="320" cy="188" r="10" fill="#fcee21" stroke="#111111" stroke-width="3" style="--d: 2.1s"></circle>
+<path fill="#ef4326" d="M54 58h150v84H54z"></path><path fill="#ffffff" d="M40 44h150v84H40z"></path>
+<path fill="#ef4326" d="M54 186h150v84H54z"></path><path fill="#ffffff" d="M40 172h150v84H40z"></path>
+<path fill="#ef4326" d="M290 88h150v152H290z"></path><path fill="#ffffff" d="M276 74h150v152H276z"></path>
+<text x="58" y="70" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111">MARKET</text><text x="58" y="198" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111">SOFTWARE</text><text x="294" y="100" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111">TESTS</text>
+<path class="cv-mark" style="--d: .2s" d="M60 114l26-16 24 8 32-20" fill="none" stroke="#111111" stroke-width="5"></path>
+<text class="cv-mark" style="--d: .4s" x="60" y="240" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#111111">{'{ }'}</text>
+<g class="cv-mark" style="--d: .6s" fill="none" stroke="#111111" stroke-width="4"><path d="M204 90C238 90 238 128 262 134"></path><path d="M204 218C238 218 238 176 262 170"></path></g><path class="cv-mark" style="--d: .7s" d="M270 136l-18 5 6-16zM270 168l-18-5 6 16z" fill="#111111"></path>
+<g class="cv-mark" style="--d: 0.90s"><circle cx="308" cy="126" r="12" fill="#5abdff" stroke="#111111" stroke-width="3"></circle><path d="M302 126l5 5 8-9" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="square"></path></g><rect class="cv-bar" x="332" y="120" width="72" height="12" fill="#111111" style="--d: 0.90s"></rect>
+<g class="cv-mark" style="--d: 1.05s"><circle cx="308" cy="162" r="12" fill="#5abdff" stroke="#111111" stroke-width="3"></circle><path d="M302 162l5 5 8-9" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="square"></path></g><rect class="cv-bar" x="332" y="156" width="50" height="12" fill="#111111" style="--d: 1.05s"></rect>
+<g class="cv-mark" style="--d: 1.20s"><circle cx="308" cy="198" r="12" fill="#5abdff" stroke="#111111" stroke-width="3"></circle><path d="M302 198l5 5 8-9" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="square"></path></g><rect class="cv-bar" x="332" y="192" width="64" height="12" fill="#111111" style="--d: 1.20s"></rect>
+<g class="cv-mark" style="--d: 1.40s"><circle cx="430" cy="40" r="14" fill="#5abdff"></circle></g>
+<g class="cv-mark" style="--d: 1.52s"><circle cx="452" cy="76" r="9" fill="#ef4326"></circle></g>
+<g class="cv-mark" style="--d: 1.64s"><circle cx="416" cy="14" r="7" fill="#fcee21"></circle></g>
 </svg>
 )}
 {name === 'checks' && (
@@ -28,7 +26,7 @@ const { name } = Astro.props;
 <path fill="#ef4326" d="M86 66h320v200H86z"></path>
 <path fill="#ffffff" d="M72 52h320v200H72z"></path>
 <path fill="#d6d6d6" d="M72 52h320v34H72z"></path>
-<g font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111"><text x="96" y="74">OURS</text><text x="216" y="74">BLOOMBERG</text></g>
+<g font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111"><text x="96" y="74">OURS</text><text x="216" y="74">EXPECTED</text></g>
 <g fill="#111111">
 <rect class="cv-bar" x="96" y="108" width="100" height="20" style="--d: .2s"></rect><rect class="cv-bar" x="216" y="108" width="100" height="20" style="--d: .3s"></rect>
 <rect class="cv-bar" x="96" y="158" width="76" height="20" style="--d: .5s"></rect><rect class="cv-bar" x="216" y="158" width="76" height="20" style="--d: .6s"></rect>
@@ -59,6 +57,20 @@ const { name } = Astro.props;
 <g class="cv-mark" style="--d: 1.2s"><circle cx="430" cy="40" r="14" fill="#5abdff"></circle></g>
 <g class="cv-mark" style="--d: 1.32s"><circle cx="452" cy="72" r="9" fill="#ef4326"></circle></g>
 <g class="cv-mark" style="--d: 1.44s"><circle cx="414" cy="14" r="7" fill="#fcee21"></circle></g>
+</svg>
+)}
+{name === 'growth' && (
+<svg aria-hidden="true" viewBox="0 0 480 300">
+<path fill="#ef4326" d="M74 44h340v236H74z"></path><path fill="#ffffff" d="M60 30h340v236H60z"></path>
+<rect x="86" y="50" width="14" height="14" fill="#5abdff"></rect><text x="108" y="62" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111">US</text><rect x="160" y="50" width="14" height="14" fill="#111111"></rect><text x="182" y="62" font-family="DM Sans Variable, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111">YOUR TEAM</text>
+<rect class="cv-bar" x="86" y="214" width="54" height="34" fill="#111111" style="--d: 0.2s"></rect><rect class="cv-mark" x="86" y="92" width="54" height="118" fill="#5abdff" style="--d: 0.5s"></rect>
+<rect class="cv-bar" x="164" y="180" width="54" height="68" fill="#111111" style="--d: 0.4s"></rect><rect class="cv-mark" x="164" y="92" width="54" height="84" fill="#5abdff" style="--d: 0.7s"></rect>
+<rect class="cv-bar" x="242" y="146" width="54" height="102" fill="#111111" style="--d: 0.6s"></rect><rect class="cv-mark" x="242" y="92" width="54" height="50" fill="#5abdff" style="--d: 0.9s"></rect>
+<rect class="cv-bar" x="320" y="120" width="54" height="128" fill="#111111" style="--d: 0.8s"></rect><rect class="cv-mark" x="320" y="92" width="54" height="24" fill="#5abdff" style="--d: 1.1s"></rect>
+<path d="M76 250h308" stroke="#111111" stroke-width="4"></path>
+<g class="cv-mark" style="--d: 1.40s"><circle cx="430" cy="40" r="14" fill="#5abdff"></circle></g>
+<g class="cv-mark" style="--d: 1.52s"><circle cx="452" cy="76" r="9" fill="#ef4326"></circle></g>
+<g class="cv-mark" style="--d: 1.64s"><circle cx="416" cy="14" r="7" fill="#fcee21"></circle></g>
 </svg>
 )}
 </span>

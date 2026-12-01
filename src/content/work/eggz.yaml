@@ -1,7 +1,7 @@
 # Case story copy, from its board. Edit text freely; bracketed [PLACEHOLDERS] block launch.
 name: Eggz
 title: "Building a social investing app, and the company around it"
-description: "How we helped Eggz go from an idea to a company ready to launch: the brand, the social investing app, the business around it and the ads."
+description: "How we helped Eggz go from an idea to a company preparing to launch: the brand, the social investing app, the business around it and the ads."
 order: 5
 area: startups
 phase: 1
@@ -19,16 +19,15 @@ did:
   - Product design
   - Web app development
   - Payments
-  - Financial model
-  - Client agreements
+  - Business planning
   - Partnerships
   - Launch planning
   - Marketing and ads
 facts:
   - k: Client
     v: Eggz
-  - k: Platform
-    v: Nuxt and Supabase
+  - k: Industry
+    v: Consumer finance
   - k: Our role
     v: Product team and fractional leadership
 goal:
@@ -42,7 +41,7 @@ chapters:
     icon: "{ }"
     title: Our approach
     body: |-
-      **From an idea to a company ready to launch.** Eggz needed more than an app. We worked alongside its founder to create the brand, design and build the product, connect its financial partners, and shape the business behind it.
+      **From an idea to a company preparing to launch.** Eggz needed more than an app. We worked alongside its founder to create the brand, design and build the product, connect its financial partners, and shape the business behind it.
   - level: 3
     title: The brand
     body: |-
@@ -57,19 +56,17 @@ chapters:
   - level: 3
     title: The app
     body: |-
-      We designed and built the whole app. Someone starts an Egg for a goal or a child, invites family and friends, and every gift gets invested. Making that feel simple was the hard part, because behind it the money passes through four financial companies, and we built the connections between them.
-
-      It's built to the standard Eggz's brokerage and payments partners expect, which is a big part of why they said yes, and it's ready to grow as families join.
+      We designed and built the whole product. Investing has a lot of moving parts, and families shouldn't have to see any of them. We connected the services behind it and kept the experience as easy as sending a gift.
     figures:
       - caption: "Eggz for every occasion (sample Eggz and events shown)"
         image:
           src: ../../assets/work/eggz-app-phones.jpg
-          alt: "Two Eggz phone screens: a baby’s Egg with $860 raised from nine contributions and a Contribute button, and a grid of sample events, including a wedding, a graduation and birthdays."
+          alt: "Two Eggz phone screens: a baby’s Egg with nine contributions and a Contribute button, and a grid of sample events, including a wedding, a graduation and birthdays."
         bare: true
   - level: 3
     title: The business around it
     body: |-
-      We also worked on the company itself, with its founder: the financial model and pricing, the agreements and policies a regulated company needs, bringing its financial partners on board, and planning the launch and the conversations with investors.
+      A product is only part of a company. We worked with Eggz's founder on business planning, pricing, partnerships and launch, so decisions about the product and the business were made together.
     figures:
       - caption: "Built for the whole family"
         image:
@@ -78,9 +75,7 @@ chapters:
   - level: 3
     title: Getting the word out
     body: |-
-      We run Eggz's marketing: the website, the campaigns and the ads that are building an audience ahead of launch. Marketing an investment product comes with rules, and we work within them.
-
-      Because the same team builds the product and runs the marketing, what we learn from a campaign goes straight back into the website and the app. Nothing gets lost handing work between an agency and a development shop.
+      The same team builds the product and runs the marketing, so what we learn from a campaign goes straight back into the website and the app.
     figures:
       - caption: "Ads designed for Eggz"
         tilted:
@@ -92,7 +87,7 @@ today:
   icon: "!"
   title: Where it is today
   body: |-
-    Eggz is ready to launch: the app is built, the company's paperwork is drafted, and three financial partners are on board.
+    The product is built, and the company is preparing to launch.
 results: []
 links:
   title: Check the work

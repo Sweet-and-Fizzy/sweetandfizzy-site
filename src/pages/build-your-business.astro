@@ -27,8 +27,8 @@ const steps = [
   {"t": "Build in steps", "x": "Releases you can show users, partners and investors, each one tested before it goes out."},
   {"t": "Grow with you", "x": "Ongoing development, and leadership help if you want it, as the business finds its footing."},
 ];
-const built = ["The brand, website and ad campaigns", "The web app, from sign-up to portfolio", "Gifts that go from a card or bank to an invested account", "Identity checks and investment accounts for kids"];
-const business = ["Financial model and pricing", "Client agreements and policies", "Getting financial partners on board"];
+const built = ["The brand, website and ad campaigns", "The web app, from sign-up to portfolio", "An experience as easy as sending a gift"];
+const business = ["Business planning and pricing", "Partnerships", "Launch planning"];
 const more: { n: string; img: ImageMetadata; x: string; href?: string }[] = [
   { n: 'BankTell', img: banktell, x: 'A bank finder for businesses that maps nearby banks and requests quotes.' },
   { n: 'Corvid Partners', img: corvid, x: 'Accurate bond calculations, on a platform the client can run.', href: '/work/corvid-partners/' },
@@ -98,7 +98,7 @@ const delay = (i: number) => `--d: ${(i * 0.1).toFixed(1)}s`;
             <div><h3>What we built</h3><ul class="bz-chk">{built.map((x) => <li>{x}</li>)}</ul></div>
             <div><h3>The business around it</h3><ul class="bz-chk">{business.map((x) => <li>{x}</li>)}</ul></div>
           </div>
-          <p class="bz-strong">From an idea to ready to launch.</p>
+          <p class="bz-strong">From an idea to a company preparing to launch.</p>
           <div class="bz-acts">
             <a class="go-lk" href="/work/eggz/"><span class="circ" aria-hidden="true"><Icon name="arrow-right" stroke={1.5} /></span><span class="x">Read the Eggz story</span></a>
             <a class="go-lk" href="https://myeggz.com/"><span class="circ" aria-hidden="true"><Icon name="arrow-right" stroke={1.5} /></span><span class="x">Visit Eggz<span class="sr-only"> (external site)</span></span></a>

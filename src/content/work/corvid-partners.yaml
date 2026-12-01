@@ -21,59 +21,65 @@ did:
   - Financial calculations
   - Data pipelines
   - Quality checks
-  - AWS
   - Building with AI
 facts:
   - k: Client
     v: Corvid Partners
-  - k: Platform
-    v: Python and AWS
+  - k: Industry
+    v: Financial data
   - k: Our role
     v: Fractional technical leadership
 goal:
   icon: "?"
   title: The goal
   body: |-
-    **Numbers traders will believe.** Corvid turns public bond trades into yields, prices and indices for corporate bonds. Traders check everything against Bloomberg, so Corvid's numbers have to match it, and Corvid has to be able to show where each one came from.
-  pull: "Every number has to hold up, whether a trader is checking it against Bloomberg or asking where it came from."
+    **Numbers people can stand behind.** Corvid's customers make decisions on its numbers. They have to be right, and Corvid has to be able to show why.
+  pull: "Every number has to hold up."
 chapters:
   - level: 2
     icon: "{ }"
     title: Our approach
     body: |-
-      **Guardrails first, then the keys.** We built the first version and set up the checks that keep the numbers right. Now Corvid builds day to day, and we stay on as fractional technical leadership: taking on the larger pieces, reviewing changes to the math, and auditing the work.
+      **Guardrails first, then the keys.** We built the first version and the checks that protect it. Now Corvid's team builds day to day, and we stay on as fractional technical leadership.
+
+      A company often needs senior technical judgment before it needs a full-time technical team. Working with us gave Corvid both the leadership and the hands to build, with room to change the mix as its own team took on more.
   - level: 3
     title: The first version
     body: |-
-      We built the first version of Corvid's yield calculator and the processing on AWS that runs it across the whole bond database. We started with plain fixed-rate bonds, then took on callable bonds, which is where most of the hard cases are.
+      We started with the simplest cases and worked up to the hardest, testing against sources the market already trusts. Getting it right early gave Corvid something solid to build on.
 
-      Matching Bloomberg sounds simple, but Bloomberg has its own way of handling dates and odd cases, and each one has to be found and matched. Getting that right early is what everything else at Corvid is built on.
+      Corvid's founders know their market, and we brought the web development skills. We worked out together what "right" meant, and turned it into tests. That kept their expertise in the product instead of only in their heads, and gave everyone the same way to tell if something worked.
     figures:
-      - caption: "A callable bond can end on any of several dates, and the yield depends on which one."
-        art: bonds
+      - caption: "What Corvid knows and what we know, turned into tests."
+        art: together
   - level: 3
-    title: Checks that keep the numbers right
+    title: Checks that keep it right
     body: |-
-      Once the calculator worked, the risk was that a later change would quietly make it worse. We set up checks against thousands of Bloomberg results that run on every change, so nothing that lowers the match rate can go in.
-
-      Every number also keeps a record of the trade it came from and the version of the code that calculated it. If a mistake turns up, Corvid can find every number it touched and recalculate them.
+      In financial software, a small change can quietly make a number wrong. We built checks that run on every change, and every number can be traced back to its source.
     figures:
-      - caption: "Every change is checked against Bloomberg. A result that stops matching blocks the change."
+      - caption: "Every change is checked. A result that stops matching blocks the change."
         art: checks
   - level: 3
     title: Handing over the keys
     body: |-
-      One of Corvid's founders now does most of the building, working with AI. They can try things without worrying about breaking what works: the checks above catch mistakes, the AI has clear guidelines to follow, and any change to the math gets a closer review before it goes in.
-
-      We stay on as fractional technical leadership. We take on the larger pieces, such as the system for loading years of trade history, and we audit the work from time to time to make sure nothing has slipped.
+      Many founders now want to build with AI, but worry about what it might break. Clear guidelines, automatic checks and closer review of sensitive changes let Corvid's team move quickly, with us there for the hard parts.
     figures:
       - caption: "Corvid builds, we review and audit, and the checks run underneath both."
         art: review
+  - level: 3
+    title: Help that changes as you grow
+    body: |-
+      What a company needs from an outside team changes. Early on, that can mean building most of the product. Later it might be reviewing the work, taking on a hard piece, or being there for a decision that's expensive to get wrong.
+
+      We plan for that from the start. Checks and clear guidelines make the platform easier for someone else to pick up, whether that's a founder, a new hire or another team. The goal is for clients to keep working with us because it's useful, and not because they're stuck.
+    figures:
+      - caption: "Our part changes as your team takes on more."
+        art: growth
 today:
   icon: "!"
   title: Where it is today
   body: |-
-    Corvid's calculator is in production and covers the main types of corporate bond. Corvid is building its pricing and analytics on top of it, and the platform is Corvid's to keep building, with us to call on for the hard parts.
+    Corvid's platform is in production, and its team is building on it. They run it day to day, and they can bring us in when a second set of eyes or an extra pair of hands would help.
 results: []
 links:
   title: Check the work
