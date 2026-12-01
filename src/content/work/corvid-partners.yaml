@@ -8,8 +8,8 @@ phase: 1
 card:
   line: "Accurate bond calculations, on a platform the client can run."
   image:
-    src: ../../assets/home/corvid.jpg
-    alt: "The Corvid Partners bond yield calculator"
+    src: ../../assets/work/corvid-tile.jpg
+    alt: "Corvid Partners logo"
 link:
   href: https://www.corvidpartners.com/
   label: Visit corvidpartners.com

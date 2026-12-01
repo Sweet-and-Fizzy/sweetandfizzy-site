@@ -59,7 +59,7 @@ areas:
     workTitle: Some of our startup work
     work:
       - { name: Eggz, line: "A social investing app for families and friends. We created the brand, built the app, and helped run the business around it.", image: ../../assets/work/eggz-website.jpg, href: /work/eggz/ }
-      - { name: Corvid Partners, line: "Accurate bond calculations, on a platform the client can run.", image: ../../assets/home/corvid.jpg, href: /work/corvid-partners/ }
+      - { name: Corvid Partners, line: "Accurate bond calculations, on a platform the client can run.", image: ../../assets/work/corvid-tile.jpg, href: /work/corvid-partners/ }
     more:
       - { name: BankTell, line: "A bank finder for businesses that maps nearby banks and requests quotes", image: ../../assets/home/banktell.jpg }
       - { name: Jemurai, line: "A friendly brand for a developer-focused cybersecurity firm, with content strategy, a WordPress site, campaigns and product work.", image: ../../assets/home/jemurai.jpg }
