@@ -16,7 +16,7 @@ heroImage:
   src: ../../assets/work/access-support-14e51022.png
   alt: The ACCESS arrow mark
 did:
-  - Design
+  - UX design
   - Drupal development
   - AI tools
   - Regression testing
@@ -47,6 +47,15 @@ chapters:
           src: ../../assets/work/access-support-1c8c0c78.jpg
           alt: The ACCESS Support home page
     icon: "{ }"
+  - level: 3
+    title: UX design
+    body: |-
+      **Making complicated things easy to understand.** ACCESS serves a large, diverse group of researchers with very different levels of experience, from a student requesting a first allocation to an engineer comparing systems. Many are working against a deadline. We designed the portal and its tools so complicated information is easy to understand, and people can quickly find what they need.
+
+      - **Clear paths to help.** The home page leads to what researchers need most: answers, people doing similar work, and a way to reach a person.
+      - **Complex information, made scannable.** Tools like the ACCESS Resource Advisor and the Software Documentation Service turn details about many systems into something a researcher can compare and act on quickly.
+      - **One consistent experience.** The tools and resource pages share one design, so moving between them feels like one product.
+      - **Telling people where they stand.** Logged-in researchers see their own account details, and the portal tells them plainly when an account isn't ready yet.
   - level: 3
     title: Community platform
     body: |-
