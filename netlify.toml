@@ -134,10 +134,10 @@
   from = "/fractals/*"
   to = "https://sweetandfizzy-fractals.netlify.app/fractals/:splat"
   status = 200
-# Touch Fractal is a Vite app built with base "/touchfractal/", so its build
-# output sits at the root of its own site and its asset URLs already carry the
-# /touchfractal/ prefix.
+
+# Touch Fractal lives at touchfractal.com. Send the old address there, keeping
+# the path and the query string so shared ?s= links still open.
 [[redirects]]
   from = "/touchfractal/*"
-  to = "https://sweetandfizzy-touchfractal.netlify.app/:splat"
-  status = 200
+  to = "https://touchfractal.com/:splat"
+  status = 301
