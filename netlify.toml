@@ -126,3 +126,11 @@
   from = "/sitemap.xml"
   to = "/sitemap-index.xml"
   status = 301
+
+# Pages from before the WordPress site that are kept as they were, each in its
+# own repo and Netlify site. Status 200 passes the request through, so the
+# visitor stays on sweetandfizzy.com at the original URL.
+[[redirects]]
+  from = "/fractals/*"
+  to = "https://sweetandfizzy-fractals.netlify.app/fractals/:splat"
+  status = 200
