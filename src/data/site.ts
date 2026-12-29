@@ -11,12 +11,14 @@ export const site = {
   nav: [
     { label: 'Case stories', href: '/work/' },
     { label: 'Publications', href: '/publications/' },
+    { label: 'About', href: '/about/' },
   ],
   footer: [
     { label: 'Contact', href: '/contact/' },
     { label: 'Planning a proposal?', href: '/planning-a-proposal/' },
     { label: 'Case stories', href: '/work/' },
     { label: 'Publications', href: '/publications/' },
+    { label: 'About', href: '/about/' },
     { label: 'Privacy', href: '/privacy/' },
     { label: 'Accessibility', href: '/accessibility/' },
   ],
