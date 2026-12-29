@@ -4,17 +4,17 @@ title: Sweet & Fizzy Digital
 description: Community platforms and AI agents for research computing programs, plus product builds for startups and websites for organizations with a story to tell.
 hero:
   title: We build community platforms and AI tools for research computing
-  lead: "And we bring the same care to startups, and to museums, nonprofits and other businesses with a story to tell."
+  lead: "And we bring the same care to startups, and to museums, nonprofits, and other businesses with a story to tell."
   doors:
-    - { n: "01", href: "#research", color: blue, title: Research computing, text: "Community platforms and AI tools that connect researchers to people, answers and computing." }
-    - { n: "02", href: "#startups", color: orange, title: Startups, text: "Discovery sprints, product design and software to launch your idea or grow what you already run." }
-    - { n: "03", href: "#websites", color: yellow, title: Websites & branding, text: "Websites, logos and brands for organizations with a story to tell, kept fast and safe after launch." }
+    - { n: "01", href: "#research", color: blue, title: Research computing, text: "Community platforms and AI tools that connect researchers to people, answers, and computing." }
+    - { n: "02", href: "#startups", color: orange, title: Startups, text: "Discovery sprints, product design, and software to launch your idea or grow what you already run." }
+    - { n: "03", href: "#websites", color: yellow, title: Websites & branding, text: "Websites, logos, and brands for organizations with a story to tell, kept fast and safe after launch." }
 areas:
   - id: research
     n: "01"
     color: blue
     title: Research computing
-    lead: Community platforms and AI tools that connect researchers to people, answers and computing.
+    lead: Community platforms and AI tools that connect researchers to people, answers, and computing.
     facts:
       - "74,000 researchers on our platform"
       - "13 communities share Connect.CI"
@@ -25,7 +25,7 @@ areas:
         body: "We adapt the agent we built for ACCESS to your program. It answers from your documentation and 11 live data sources, and acts with each user's own permissions. We test every agent on questions your staff write."
         link: { label: AI agents, href: /services/ai-agents/ }
       - title: Connect.CI platform
-        body: "Start with features 13 research computing communities already share, like directories, events, mentorship and single sign-on, then fund only what is new for your program. Membership starts at $5,000 a year, and every improvement is shared."
+        body: "Start with features 13 research computing communities already share, like directories, events, mentorship, and single sign-on, then fund only what is new for your program. Membership starts at $5,000 a year, and every improvement is shared."
         link: { label: Connect.CI, href: /connect-ci/ }
       - title: Curated catalogs
         body: "We built the Open OnDemand Appverse, the community app catalog that won best paper at PEARC 2026. We can build one for your program the same way, with submissions from GitHub and moderators who review each listing."
@@ -34,18 +34,18 @@ areas:
     secondary: { label: Planning a proposal?, href: /planning-a-proposal/ }
     workTitle: Some of our research computing work
     work:
-      - { name: ACCESS Support, line: "The support hub for the NSF ACCESS program: knowledge base, directory, affinity groups and matching services.", image: ../../assets/home/access-support.jpg, href: /work/access-support/ }
+      - { name: ACCESS Support, line: "The support hub for the NSF ACCESS program: knowledge base, directory, affinity groups, and matching services.", image: ../../assets/home/access-support.jpg, href: /work/access-support/ }
       - { name: ACCESS AI Assistant, line: An AI support agent that answers researchers from the ACCESS documentation and live system data in one conversation., image: ../../assets/home/access-ai.jpg, href: /work/access-ai-assistant/ }
     more:
       - { name: Open OnDemand, line: A refreshed openondemand.org and a Community Hub with a Contributor Wall, image: ../../assets/home/ood.jpg, href: /work/open-ondemand/ }
       - { name: Open OnDemand Appverse, line: "A shared catalog of Open OnDemand apps. Best paper, PEARC 2026", image: ../../assets/home/appverse.jpg, href: /work/open-ondemand/#the-appverse }
       - { name: Open OnDemand job submission, line: AI assistants that run computing jobs with the researcher’s own permissions, image: ../../assets/work/ood-api-exchange.png, href: /services/ai-agents/ }
-      - { name: MGHPCC, line: "The mghpcc.org website, plus SC booths, a kiosk and a showcase of research projects", image: ../../assets/home/mghpcc.jpg, href: /work/mghpcc/ }
+      - { name: MGHPCC, line: "The mghpcc.org website, plus SC booths, a kiosk, and a showcase of research projects", image: ../../assets/home/mghpcc.jpg, href: /work/mghpcc/ }
   - id: startups
     n: "02"
     color: orange
     title: Startups
-    lead: Founders and growing companies bring us ideas in fintech, education and beyond, and we help them ship and grow.
+    lead: Founders and growing companies bring us ideas in fintech, education, and beyond, and we help them ship and grow.
     facts:
       - "Fixed-price discovery sprints"
       - "From a first sketch to launch"
@@ -62,21 +62,21 @@ areas:
       - { name: Corvid Partners, line: "Accurate bond calculations, on a platform the client can run.", image: ../../assets/work/corvid-tile.jpg, href: /work/corvid-partners/ }
     more:
       - { name: BankTell, line: "A bank finder for businesses that maps nearby banks and requests quotes", image: ../../assets/home/banktell.jpg }
-      - { name: Jemurai, line: "A friendly brand for a developer-focused cybersecurity firm, with content strategy, a WordPress site, campaigns and product work.", image: ../../assets/home/jemurai.jpg }
+      - { name: Jemurai, line: "A friendly brand for a developer-focused cybersecurity firm, with content strategy, a WordPress site, campaigns, and product work.", image: ../../assets/home/jemurai.jpg }
       - { name: Reading Success Lab, line: "Online reading screening and practice from 17 years of UMass research", image: ../../assets/home/rsl.jpg, href: "https://readingsuccesslab.com" }
   - id: websites
     n: "03"
     color: yellow
     title: Websites & branding
-    lead: Websites, logos and brands for organizations with a story to tell, from museums to authors and bands.
+    lead: Websites, logos, and brands for organizations with a story to tell, from museums to authors and bands.
     facts:
       - "Projects from about $2,500"
       - "Accessible from the first sketch"
       - "Care plans keep sites fast and safe"
     offers:
       - { title: Websites, body: "Fast sites that tell your story well and are easy for your team to update, accessible from the first sketch. Projects start at about $2,500." }
-      - { title: Logos and brand identities, body: "Names, logos and visual identities that make your organization easy to recognize and remember, for programs like Campus Champions and Ask.CI, small businesses, authors and artists." }
-      - { title: Care plans, body: "Hosting, updates, backups and small fixes, so your site stays fast and safe, whether we built it or not." }
+      - { title: Logos and brand identities, body: "Names, logos, and visual identities that make your organization easy to recognize and remember, for programs like Campus Champions and Ask.CI, small businesses, authors, and artists." }
+      - { title: Care plans, body: "Hosting, updates, backups, and small fixes, so your site stays fast and safe, whether we built it or not." }
     cta: { label: Tell us about your website, href: /contact/?audience=website }
     workTitle: Website and branding work
     work:
@@ -96,5 +96,5 @@ principles:
     - { color: blue, title: One team, text: The same people scope your project and build it. }
 contact:
   title: Tell us what you are working on
-  body: A program, a product, a proposal or a website. Lissie or Andrew will reply within two days.
+  body: A program, a product, a proposal, or a website. Lissie or Andrew will reply within two days.
   button: Contact us

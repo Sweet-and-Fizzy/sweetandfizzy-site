@@ -62,7 +62,7 @@ chapters:
   - level: 3
     title: Handing over the keys
     body: |-
-      Many founders now want to build with AI, but worry about what it might break. Clear guidelines, automatic checks and closer review of sensitive changes let Corvid's team move quickly, with us there for the hard parts.
+      Many founders now want to build with AI, but worry about what it might break. Clear guidelines, automatic checks, and closer review of sensitive changes let Corvid's team move quickly, with us there for the hard parts.
     figures:
       - caption: "Corvid builds, we review and audit, and the checks run underneath both."
         art: review
@@ -71,7 +71,7 @@ chapters:
     body: |-
       What a company needs from an outside team changes. Early on, that can mean building most of the product. Later it might be reviewing the work, taking on a hard piece, or being there for a decision that's expensive to get wrong.
 
-      We plan for that from the start. Checks and clear guidelines make the platform easier for someone else to pick up, whether that's a founder, a new hire or another team. The goal is for clients to keep working with us because it's useful, and not because they're stuck.
+      We plan for that from the start. Checks and clear guidelines make the platform easier for someone else to pick up, whether that's a founder, a new hire, or another team. The goal is for clients to keep working with us because it's useful, and not because they're stuck.
     figures:
       - caption: "Our part changes as your team takes on more."
         art: growth

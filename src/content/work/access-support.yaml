@@ -8,7 +8,7 @@ card:
     alt: "The ACCESS Support home page"
 order: 1
 phase: 1
-description: "How we built ACCESS Support, the NSF ACCESS program's help hub: knowledge base, affinity groups, Q&A assistant and tools on Connect.CI."
+description: "How we built ACCESS Support, the NSF ACCESS program's help hub: knowledge base, affinity groups, Q&A assistant, and tools on Connect.CI."
 link:
   href: https://support.access-ci.org/
   label: Visit support.access-ci.org
@@ -34,7 +34,7 @@ goal:
   icon: "?"
   title: The goal
   body: |-
-    **A new program, and a lot of people with questions.** In 2022, ACCESS took over from XSEDE as the NSF program that gives researchers time on national computing systems. Many of the people it serves are scientists, economists and engineers with a research question and a deadline, not computing experts. They needed to know which system to use, where to get trainings, and a place to ask when they get stuck.
+    **A new program, and a lot of people with questions.** In 2022, ACCESS took over from XSEDE as the NSF program that gives researchers time on national computing systems. Many of the people it serves are scientists, economists, and engineers with a research question and a deadline, not computing experts. They needed to know which system to use, where to get trainings, and a place to ask when they get stuck.
   pull: Asking for help with a supercomputer should feel as easy as asking a colleague.
 chapters:
   - level: 2
@@ -59,7 +59,7 @@ chapters:
   - level: 3
     title: Community platform
     body: |-
-      **One place for news, events and people.** ACCESS Support runs on Connect.CI, so it shares the platform’s community features and keeps people up to date:
+      **One place for news, events, and people.** ACCESS Support runs on Connect.CI, so it shares the platform’s community features and keeps people up to date:
 
       - Events and announcements
       - Event registration
@@ -82,7 +82,7 @@ chapters:
           alt: The ACCESS Q&A assistant answering a question
   - level: 3
     title: Affinity groups
-    body: "Affinity groups give communities of practice their own space for news, events, resources and email lists, from ACCESS Allocations to the resource provider channels. Group announcements reach hundreds of thousands of inboxes every quarter."
+    body: "Affinity groups give communities of practice their own space for news, events, resources, and email lists, from ACCESS Allocations to the resource provider channels. Group announcements reach hundreds of thousands of inboxes every quarter."
     figures:
       - caption: Affinity groups on ACCESS Support
         image:
@@ -108,7 +108,7 @@ chapters:
       - caption: Tools in Practice, the ACCESS researcher stories
         image:
           src: ../../assets/work/access-researcher-stories.jpg
-          alt: The Tools in Practice researcher stories page, listing stories on CryoEM, AI math reasoning and molecular dynamics
+          alt: The Tools in Practice researcher stories page, listing stories on CryoEM, AI math reasoning, and molecular dynamics
 today:
   icon: "!"
   title: Where it is today

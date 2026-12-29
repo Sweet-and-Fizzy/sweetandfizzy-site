@@ -11,40 +11,40 @@ import jemurai from '../assets/home/jemurai.jpg';
 
 // Copy from the "Build your business page" board.
 const services = [
-  {"t": "Product design", "x": "Research, flows and interface design that turn an idea into something people can use and investors can see."},
-  {"t": "Development", "x": "Web apps, integrations and data pipelines, built to pass the scrutiny of partners, auditors and customers."},
+  {"t": "Product design", "x": "Research, flows, and interface design that turn an idea into something people can use and investors can see."},
+  {"t": "Development", "x": "Web apps, integrations, and data pipelines, built to pass the scrutiny of partners, auditors, and customers."},
   {"t": "AI where it fits", "x": "Features that save your users real time, not a chatbot added for the pitch deck."},
-  {"t": "Brand and marketing", "x": "Names, logos, websites and launch campaigns, so a young company looks like one people can trust."},
-  {"t": "Analytics", "x": "Tracking that shows who signs up, what they use and where they drop off, so decisions rest on numbers."},
-  {"t": "Launch and after", "x": "Hosting, monitoring and steady improvement once real customers arrive. You own the code."},
+  {"t": "Brand and marketing", "x": "Names, logos, websites, and launch campaigns, so a young company looks like one people can trust."},
+  {"t": "Analytics", "x": "Tracking that shows who signs up, what they use, and where they drop off, so decisions rest on numbers."},
+  {"t": "Launch and after", "x": "Hosting, monitoring, and steady improvement once real customers arrive. You own the code."},
 ];
 const sprints = [
   {"t": "You have an idea", "x": "Hands-on sessions sharpen it into an MVP scope, so you know what to build first.", "items": ["A first version scoped to what users need", "Designs you can put in front of people", "A budget and timeline you can show investors"]},
-  {"t": "You already run a product", "x": "We map what you have and work out what to keep, replace or license, and what to build next.", "items": ["What to keep, replace or license, and what each costs to run", "A scope you can put out to bid, and a shortlist of vendors", "A plan that shows investors what the next stage costs"]},
+  {"t": "You already run a product", "x": "We map what you have and work out what to keep, replace, or license, and what to build next.", "items": ["What to keep, replace, or license, and what each costs to run", "A scope you can put out to bid, and a shortlist of vendors", "A plan that shows investors what the next stage costs"]},
 ];
 const steps = [
   {"t": "Start with discovery", "x": "A fixed-price sprint, so you see how we work before committing to more."},
-  {"t": "Build in steps", "x": "Releases you can show users, partners and investors, each one tested before it goes out."},
+  {"t": "Build in steps", "x": "Releases you can show users, partners, and investors, each one tested before it goes out."},
   {"t": "Grow with you", "x": "Ongoing development, and leadership help if you want it, as the business finds its footing."},
 ];
-const built = ["The brand, website and ad campaigns", "The web app, from sign-up to portfolio", "An experience as easy as sending a gift"];
+const built = ["The brand, website, and ad campaigns", "The web app, from sign-up to portfolio", "An experience as easy as sending a gift"];
 const business = ["Business planning and pricing", "Partnerships", "Launch planning"];
 const more: { n: string; img: ImageMetadata; x: string; href?: string }[] = [
   { n: 'BankTell', img: banktell, x: 'A bank finder for businesses that maps nearby banks and requests quotes.' },
   { n: 'Corvid Partners', img: corvid, x: 'Accurate bond calculations, on a platform the client can run.', href: '/work/corvid-partners/' },
   { n: 'Reading Success Lab', img: rsl, x: 'Online reading screening and practice from 17 years of UMass research.' },
-  { n: 'Jemurai', img: jemurai, x: 'Brand, content strategy, site, campaigns and product work for a cybersecurity firm.' },
+  { n: 'Jemurai', img: jemurai, x: 'Brand, content strategy, site, campaigns, and product work for a cybersecurity firm.' },
 ];
 const delay = (i: number) => `--d: ${(i * 0.1).toFixed(1)}s`;
 ---
-<Base title="Build your business" description="Product design, software and fractional leadership for founders and growing companies, from a first version to the platform you already run.">
+<Base title="Build your business" description="Product design, software, and fractional leadership for founders and growing companies, from a first version to the platform you already run.">
   <div class="bz">
   <section class="page-hero" aria-labelledby="bz-title">
     <div class="wrap hero-in bz-hero">
       <div class="bz-intro">
         <p class="eyebrow-xl">For founders and growing companies</p>
         <h1 id="bz-title" class="h1-xl">Your software, and the business around it.</h1>
-        <p class="bz-lead">From a first version to the platform you already run, we design, build and untangle the product, and help with the partners, plans and decisions that come with it.</p>
+        <p class="bz-lead">From a first version to the platform you already run, we design, build, and untangle the product, and help with the partners, plans, and decisions that come with it.</p>
         <div class="bz-acts">
           <a class="btn btn-light" href="/contact/?audience=startup">Talk about your business<Icon name="arrow-right" class="ar" size={20} stroke={2} /></a>
           <a class="lk lk-light cta-lk" href="/work/eggz/">Read the Eggz story</a>
@@ -71,7 +71,7 @@ const delay = (i: number) => `--d: ${(i * 0.1).toFixed(1)}s`;
 
   <section aria-labelledby="what-h">
     <div class="wrap bz-sec">
-      <div class="bz-head rv"><h2 id="what-h">What we do</h2><p>One small team for the product, the brand and the decisions around them.</p></div>
+      <div class="bz-head rv"><h2 id="what-h">What we do</h2><p>One small team for the product, the brand, and the decisions around them.</p></div>
       <div class="bz-cards">
         {services.map((s, i) => <article class="rv" style={delay(i % 3)}><span class="bz-rule" aria-hidden="true"></span><h3>{s.t}</h3><p>{s.x}</p></article>)}
       </div>
@@ -111,9 +111,9 @@ const delay = (i: number) => `--d: ${(i * 0.1).toFixed(1)}s`;
 
   <section aria-labelledby="range-h">
     <div class="wrap bz-sec">
-      <div class="bz-head rv"><h2 id="range-h">New industry, same discipline</h2><p>We have built for investing, banking, bond analytics, education, cybersecurity and national research computing. We learn your domain quickly, and we work alongside the specialists you already rely on rather than around them.</p></div>
+      <div class="bz-head rv"><h2 id="range-h">New industry, same discipline</h2><p>We have built for investing, banking, bond analytics, education, cybersecurity, and national research computing. We learn your domain quickly, and we work alongside the specialists you already rely on rather than around them.</p></div>
       <div class="bz-two">
-        <div class="rv"><h3>Used to shared systems</h3><p>For ACCESS and Connect.CI, we build inside a system shared by NSF, universities and other funded teams, each owning its own piece. Thirteen communities run on the platform we maintain.</p></div>
+        <div class="rv"><h3>Used to shared systems</h3><p>For ACCESS and Connect.CI, we build inside a system shared by NSF, universities, and other funded teams, each owning its own piece. Thirteen communities run on the platform we maintain.</p></div>
         <div class="rv" style={delay(1)}><h3>Built on what already works</h3><p>Not everything should be custom. We build the parts that make your business different on top of the platforms and vendors that already do the rest well, and you keep your data and accounts.</p></div>
       </div>
     </div>
@@ -143,7 +143,7 @@ const delay = (i: number) => `--d: ${(i * 0.1).toFixed(1)}s`;
     </div>
   </section>
 
-  <CtaBand title="Tell us where you are" body="What you are building, what you already run and what is in the way. We will tell you honestly whether we are the right fit." button="Talk to us" href="/contact/?audience=startup" />
+  <CtaBand title="Tell us where you are" body="What you are building, what you already run, and what is in the way. We will tell you honestly whether we are the right fit." button="Talk to us" href="/contact/?audience=startup" />
   </div>
 </Base>
 <style is:global>

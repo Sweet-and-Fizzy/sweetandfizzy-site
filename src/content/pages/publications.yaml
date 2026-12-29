@@ -1,15 +1,15 @@
 # Publications page copy. Layout from the Publications board; copy from the Draft copy tab.
 title: Publications
-description: Peer-reviewed papers on the community platforms, catalogs and AI tools Sweet & Fizzy Digital builds with the research computing community.
+description: Peer-reviewed papers on the community platforms, catalogs, and AI tools Sweet & Fizzy Digital builds with the research computing community.
 hero:
   eyebrow: Publications
   title: Papers and writing
-  body: "We publish what we build with the research computing community, so programs can see how the work holds up. These papers cover the platforms, catalogs and AI tools we build and run with our partners."
+  body: "We publish what we build with the research computing community, so programs can see how the work holds up. These papers cover the platforms, catalogs, and AI tools we build and run with our partners."
 stats:
   - { n: "5", label: co-authored peer-reviewed papers }
   - { n: "1", label: best paper award }
-  - { n: "3", label: "venues: SC, PEARC and JOCSE" }
-note: "Newest first within each group. Sweet & Fizzy authors are Andrew Pasquale, Lissie Fein, Joe Bacal and Miles France."
+  - { n: "3", label: "venues: SC, PEARC, and JOCSE" }
+note: "Newest first within each group. Sweet & Fizzy authors are Andrew Pasquale, Lissie Fein, Joe Bacal, and Miles France."
 groups:
   - title: AI agents
     color: yellow

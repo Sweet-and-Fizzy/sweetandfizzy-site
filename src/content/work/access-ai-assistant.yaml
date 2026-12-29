@@ -32,7 +32,7 @@ goal:
   icon: "?"
   title: The goal
   body: |-
-    **Good answers need the docs and the live system at once.** ACCESS researchers ask questions that mix the two: how to request a GPU allocation, and which GPU systems are up today. Documentation answers the first half. The second lives in allocation, status and resource systems that a documentation chatbot cannot see.
+    **Good answers need the docs and the live system at once.** ACCESS researchers ask questions that mix the two: how to request a GPU allocation, and which GPU systems are up today. Documentation answers the first half. The second lives in allocation, status, and resource systems that a documentation chatbot cannot see.
 
     When an assistant cannot see live data, it either guesses or sends people to file a ticket. ACCESS support handles more than 10,000 tickets a year.
   pull: "Which GPU systems can I get time on, and which are up today?"
@@ -60,11 +60,11 @@ chapters:
       - It gives one answer, with live facts and documentation together
       - If it cannot help, it opens a ticket for a person
     figures:
-      - caption: "How the agent works: the researcher's verified identity flows through to the tools that act, and the model, retrieval and data stores stay inside the institution. From the HUST @ SC26 paper."
+      - caption: "How the agent works: the researcher's verified identity flows through to the tools that act, and the model, retrieval, and data stores stay inside the institution. From the HUST @ SC26 paper."
         wide: true
         image:
           src: ../../assets/work/access-ai-architecture.png
-          alt: "Architecture diagram. A user signs in with CILogon in the browser or chat, and a verified identity token (JWT) passes to the agent: a single tool-calling loop that manages context and verifies identity. The agent uses an open model, Qwen on the University of Kentucky's vLLM; retrieval over a curated documentation corpus; read tools for status, hardware, software, events, allocations and XDMoD; and write tools for tickets, events and announcements, gated by the acting user's identity token. Sessions, evaluations and reviews go to data stores. Everything sits inside an institutional boundary, and only metadata telemetry leaves it. Verified identity end to end."
+          alt: "Architecture diagram. A user signs in with CILogon in the browser or chat, and a verified identity token (JWT) passes to the agent: a single tool-calling loop that manages context and verifies identity. The agent uses an open model, Qwen on the University of Kentucky's vLLM; retrieval over a curated documentation corpus; read tools for status, hardware, software, events, allocations, and XDMoD; and write tools for tickets, events, and announcements, gated by the acting user's identity token. Sessions, evaluations, and reviews go to data stores. Everything sits inside an institutional boundary, and only metadata telemetry leaves it. Verified identity end to end."
   - level: 3
     title: 11 MCP servers
     body: |-
@@ -85,10 +85,10 @@ chapters:
       - caption: "Example: upcoming GPU training, read live from the ACCESS events server"
         image:
           src: ../../assets/work/access-ai-events-answer.jpg
-          alt: "The ACCESS AI Assistant listing an upcoming GPU programming course on November 10, 2026, with speaker, description and registration link"
+          alt: "The ACCESS AI Assistant listing an upcoming GPU programming course on November 10, 2026, with speaker, description, and registration link"
   - level: 3
     title: From answering to acting
-    body: "**It can register a researcher for a training.** Asked to sign someone up for a training, the agent finds the event, checks the seats and shows exactly what would happen. Nothing is submitted until the researcher confirms, and the registration is made under their own signed-in identity, just as if they had used the events portal themselves."
+    body: "**It can register a researcher for a training.** Asked to sign someone up for a training, the agent finds the event, checks the seats, and shows exactly what would happen. Nothing is submitted until the researcher confirms, and the registration is made under their own signed-in identity, just as if they had used the events portal themselves."
     figures:
       - caption: "Example from our test environment: the agent explains, and the researcher confirms in the side pane."
         image:

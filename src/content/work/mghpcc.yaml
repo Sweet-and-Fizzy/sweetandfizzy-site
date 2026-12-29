@@ -8,7 +8,7 @@ card:
     alt: "An MGHPCC booth panel and research kiosk designed for SC"
 order: 4
 phase: 1
-description: "How we tell the MGHPCC's story online and at SC: the mghpcc.org website, booth design, interactive kiosks and research showcases."
+description: "How we tell the MGHPCC's story online and at SC: the mghpcc.org website, booth design, interactive kiosks, and research showcases."
 link:
   href: https://mghpcc.org/
   label: Visit mghpcc.org
@@ -33,9 +33,9 @@ goal:
   icon: "?"
   title: The goal
   body: |-
-    **Show what a shared research computing center makes possible.** For more than a decade, the MGHPCC in Holyoke, Massachusetts has served researchers, educators and students across New England. It's a partnership of universities, including Boston University, Harvard, MIT, Northeastern, the University of Massachusetts and Yale, with the Commonwealth of Massachusetts and the city of Holyoke. It was the first university research data center to earn LEED Platinum.
+    **Show what a shared research computing center makes possible.** For more than a decade, the MGHPCC in Holyoke, Massachusetts has served researchers, educators, and students across New England. It's a partnership of universities, including Boston University, Harvard, MIT, Northeastern, the University of Massachusetts, and Yale, with the Commonwealth of Massachusetts and the city of Holyoke. It was the first university research data center to earn LEED Platinum.
 
-    It exists for research and education, not commercial services. Researchers from member universities and partner organizations use it to study health, clean energy, public safety, the environment and the universe. The center needed to explain what it is in plain terms, showcase the research those institutions do on its systems, and introduce the community partners it works with. That story had to work on mghpcc.org all year, and at SC, the largest supercomputing conference in the world.
+    It exists for research and education, not commercial services. Researchers from member universities and partner organizations use it to study health, clean energy, public safety, the environment, and the universe. The center needed to explain what it is in plain terms, showcase the research those institutions do on its systems, and introduce the community partners it works with. That story had to work on mghpcc.org all year, and at SC, the largest supercomputing conference in the world.
   pull: The MGHPCC is the building. Its members and partners are the story.
 chapters:
   - level: 2
@@ -50,12 +50,12 @@ chapters:
   - level: 3
     title: The MGHPCC website
     body: |-
-      **Everything the center does, in one place.** We design and build mghpcc.org on WordPress, so researchers, partners and the public can see what runs in Holyoke and who it serves:
+      **Everything the center does, in one place.** We design and build mghpcc.org on WordPress, so researchers, partners, and the public can see what runs in Holyoke and who it serves:
 
       - A catalog of research projects, from health to clean energy
       - Collaborative projects with regional and national networks
       - Outreach and education, internships and scholarships
-      - News, events and monthly publications
+      - News, events, and monthly publications
     figures:
       - caption: The mghpcc.org home page
         image:
@@ -84,7 +84,7 @@ chapters:
           alt: A research project page for the Harvard Billion Object Platform
   - level: 3
     title: Print displays
-    body: "**The research, in print.** Twelve panels mounted in the booth feature projects from principal members, regional partnerships and collaborative projects. QR codes send people to the website to learn more."
+    body: "**The research, in print.** Twelve panels mounted in the booth feature projects from principal members, regional partnerships, and collaborative projects. QR codes send people to the website to learn more."
     figures:
       - caption: Booth display panels
         image:
@@ -118,5 +118,5 @@ next:
   label: "Next: ACCESS Support"
 cta:
   title: Heading to a conference?
-  body: Tell us about your event. We can design the booth, the kiosk and the website that goes with it.
+  body: Tell us about your event. We can design the booth, the kiosk, and the website that goes with it.
   button: Tell us about your event

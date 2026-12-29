@@ -1,11 +1,11 @@
 # Connect.CI page copy. Layout from the Connect.CI board; copy from the Draft copy tab.
 # Edit text freely; bracketed [PLACEHOLDERS] block launch.
 title: Connect.CI community platform
-description: "Connect.CI gives research computing communities directories, events, mentorship, a knowledge base, single sign-on and AI tools. 13 communities share it."
+description: "Connect.CI gives research computing communities directories, events, mentorship, a knowledge base, single sign-on, and AI tools. 13 communities share it."
 hero:
   eyebrow: Connect.CI community platform
   title: Start with what 13 research computing communities already share.
-  body: "Connect.CI gives your community directories, events, mentorship, a shared knowledge base, single sign-on and AI tools from the first day. Your budget goes to what is new about your program, and what we build for you becomes part of the platform for everyone."
+  body: "Connect.CI gives your community directories, events, mentorship, a shared knowledge base, single sign-on, and AI tools from the first day. Your budget goes to what is new about your program, and what we build for you becomes part of the platform for everyone."
   primary: { label: Bring your community, href: /contact/?audience=program }
   secondary: { label: Read the papers, href: "#papers" }
 stats:
@@ -15,25 +15,25 @@ stats:
   - { n: "628", label: events hosted in the last year }
 communities:
   title: Communities on Connect.CI
-  lead: "Each community has its own site, name and look. Members keep one profile as they move between them."
+  lead: "Each community has its own site, name, and look. Members keep one profile as they move between them."
   link: { label: Visit connectci.org, href: "https://connectci.org/" }
   items:
-    - { name: ACCESS Support, href: "https://support.access-ci.org/", logo: ../../assets/logos/access-support.png, text: "Information, events, video learning, affinity groups and MATCH services for researchers in the NSF ACCESS program." }
-    - { name: Campus Champions, href: "https://campuschampions.cyberinfrastructure.org/", logo: ../../assets/logos/campus-champions.svg, text: "A home for a dedicated national network of research computing facilitators, with membership, a community directory, mentorship and more." }
+    - { name: ACCESS Support, href: "https://support.access-ci.org/", logo: ../../assets/logos/access-support.png, text: "Information, events, video learning, affinity groups, and MATCH services for researchers in the NSF ACCESS program." }
+    - { name: Campus Champions, href: "https://campuschampions.cyberinfrastructure.org/", logo: ../../assets/logos/campus-champions.svg, text: "A home for a dedicated national network of research computing facilitators, with membership, a community directory, mentorship, and more." }
     - { name: CCMNet, href: "https://ccmnet.org/", logo: ../../assets/logos/ccmnet.jpg, text: "The Cyberinfrastructure Community-wide Mentorship Network, running structured mentor and mentee engagements." }
     - { name: Open OnDemand Community Hub, href: "https://ondemand.connectci.org/", logo: ../../assets/logos/ood-hub.svg, text: "An active affinity group community, the Appverse app catalog, best practices for classroom support, and a contributor wall." }
     - { name: Pennsylvania Science DMZ, href: "https://pasciencedmz.connectci.org/", logo: ../../assets/logos/pa-science-dmz.png, text: "A portal that pairs faculty research with student researchers and IT expertise, using the PA Science DMZ network." }
     - { name: Regional cyberteams, href: "https://necyberteam.org/", logo: ../../assets/logos/ne-cyberteam.png, text: "Where Connect.CI started: project workflows for regional cyberteams, beginning with the Northeast Cyberteam." }
 features:
   title: What your community gets on day one
-  lead: "Turn on the features you need. All of it is hosted, secured and kept current as part of membership."
+  lead: "Turn on the features you need. All of it is hosted, secured, and kept current as part of membership."
   items:
-    - { icon: People directories, title: People directories, text: "Searchable profiles with skills, interests and expertise tags." }
-    - { icon: Affinity groups, title: Affinity groups, text: "Topic groups with coordinators, announcements, meeting notes and mailing lists." }
-    - { icon: Events, title: Events, text: "Recurring events with registration, waitlists, reminders, surveys and recordings." }
+    - { icon: People directories, title: People directories, text: "Searchable profiles with skills, interests, and expertise tags." }
+    - { icon: Affinity groups, title: Affinity groups, text: "Topic groups with coordinators, announcements, meeting notes, and mailing lists." }
+    - { icon: Events, title: Events, text: "Recurring events with registration, waitlists, reminders, surveys, and recordings." }
     - { icon: Knowledge base, title: Knowledge base, text: "Curated tutorials and documentation, with community voting and Ask.CI questions and answers." }
     - { icon: Mentorship and matching, title: Mentorship and matching, text: "Structured engagements with goals and progress tracking." }
-    - { icon: Recognition, title: Recognition, text: "A shared community profile, badges and contributor walls." }
+    - { icon: Recognition, title: Recognition, text: "A shared community profile, badges, and contributor walls." }
     - { icon: App catalogs, title: App catalogs, text: "Catalogs kept in sync with GitHub, like the Open OnDemand Appverse." }
     - { icon: AI layer, title: AI tools, text: "A support assistant, plus MCP servers (Model Context Protocol, the standard way AI tools read live data) for platform content." }
     - { icon: Single sign-on, title: Single sign-on, text: "CILogon across every community, so members log in with their own institution's account." }
@@ -42,14 +42,14 @@ help:
   lead: "Platforms succeed when content gets updated, coordinators feel confident, and members stay engaged. We can help."
   items:
     - { title: Coordinator training, text: "We get affinity group coordinators comfortable running their groups on the platform." }
-    - { title: Moderation help, text: "Clear policies, the right tools and a hand when something needs attention." }
-    - { title: Onboarding, text: "Content migration, launch planning and outreach to your members." }
-    - { title: Engagement reporting, text: "Membership, event and activity numbers ready for your annual reports." }
+    - { title: Moderation help, text: "Clear policies, the right tools, and a hand when something needs attention." }
+    - { title: Onboarding, text: "Content migration, launch planning, and outreach to your members." }
+    - { title: Engagement reporting, text: "Membership, event, and activity numbers ready for your annual reports." }
 budget:
   title: Your budget goes to features you need
   lead: "The Connect.CI platform has most of what a community needs. You fund the extras that would help your program."
   steps:
-    - { n: "01", title: Start with what's built, text: "Launch your site on the shared platform with your name, your look and the features you need." }
+    - { n: "01", title: Start with what's built, text: "Launch your site on the shared platform with your name, your look, and the features you need." }
     - { n: "02", title: Build what is new, text: "Fund development for the part of your program nobody has built yet." }
     - { n: "03", title: Everyone benefits, text: "What you build, others can use. What they build, you can use." }
 owners:
@@ -62,13 +62,13 @@ membership:
   # true hides the heading, intro and price tiers; the FAQ below them still shows
   hidden: true
   title: Membership
-  lead: "Membership includes hosting, security patches and Drupal version upgrades.<br>**Onboarding starts at $8,000.** Development for your program is scoped separately and can be written into your proposal."
+  lead: "Membership includes hosting, security patches, and Drupal version upgrades.<br>**Onboarding starts at $8,000.** Development for your program is scoped separately and can be written into your proposal."
   tiers:
     - name: Community
       who: User groups and cyberteams
       price: "$5,000"
       per: a year
-      items: [Your site on the shared platform, "Your domain, name and theme", "Directory, events, groups, knowledge base and single sign-on", "Hosting, security and upgrades"]
+      items: [Your site on the shared platform, "Your domain, name, and theme", "Directory, events, groups, knowledge base, and single sign-on", "Hosting, security, and upgrades"]
       cta: { label: Start as a Community, href: /contact/?audience=program }
     - name: Program
       who: NSF programs and funded projects
@@ -86,15 +86,15 @@ faq:
   title: Questions programs ask
   items:
     - q: Can our community have its own domain and look?
-      a: "Yes. Each community has its own domain, name, theme and navigation, while sharing members and knowledge with the rest of the platform."
+      a: "Yes. Each community has its own domain, name, theme, and navigation, while sharing members and knowledge with the rest of the platform."
     - q: Who owns our content and member data?
-      a: "Your content is yours: pages, events, groups, knowledge base articles and engagement records, and we help you export them at any time. Each member's account belongs to that person, because one account works across every community they join. If your community moves off the platform, you take your member list and their activity in your community. Each person's wider profile stays theirs."
+      a: "Your content is yours: pages, events, groups, knowledge base articles, and engagement records, and we help you export them at any time. Each member's account belongs to that person, because one account works across every community they join. If your community moves off the platform, you take your member list and their activity in your community. Each person's wider profile stays theirs."
     - q: Is the platform accessible?
       a: "We build new features to WCAG 2.2 Level AA and check them with automated accessibility tests before release."
     - q: How long does onboarding take?
       a: "A few weeks for a site built from the platform's existing features. The Pennsylvania Science DMZ portal was stood up in a few weeks. New features take longer, and we scope them with you."
     - q: Can Connect.CI be written into our proposal budget?
-      a: "Yes. Membership and development fit a subaward or a purchase order. We provide budget text, a statement of work and sustainability language."
+      a: "Yes. Membership and development fit a subaward or a purchase order. We provide budget text, a statement of work, and sustainability language."
     - q: What happens to features we fund?
       a: "They become part of the shared platform. We maintain them with everything else, and other communities that need them can use them."
 papers:
@@ -114,5 +114,5 @@ supporters:
     - { name: "Texas A&M", logo: texas-am.png }
 cta:
   title: Bring your community to Connect.CI
-  body: "Tell us about your program and your timeline. If you are writing a proposal, we can provide budget text, a statement of work and sustainability language."
+  body: "Tell us about your program and your timeline. If you are writing a proposal, we can provide budget text, a statement of work, and sustainability language."
   button: Talk to us

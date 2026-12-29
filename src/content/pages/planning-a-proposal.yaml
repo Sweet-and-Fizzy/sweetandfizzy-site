@@ -1,18 +1,18 @@
 # Planning a proposal? page copy, from the Draft copy tab.
 title: Planning a proposal?
-description: Bring Sweet & Fizzy Digital into your NSF proposal for a community platform, AI tools or web engineering, from our sections to full drafting.
+description: Bring Sweet & Fizzy Digital into your NSF proposal for a community platform, AI tools, or web engineering, from our sections to full drafting.
 accent: yellow
 hero:
   eyebrow: Planning a proposal?
   title: From the first draft to the funded project.
-  body: "If your program needs a community platform, AI tools or web engineering, bring us in before the deadline. We have worked inside NSF programs for years, and we know what reviewers look for in the technical and sustainability sections."
+  body: "If your program needs a community platform, AI tools, or web engineering, bring us in before the deadline. We have worked inside NSF programs for years, and we know what reviewers look for in the technical and sustainability sections."
   primary: { label: Talk about your proposal, href: /contact/?audience=proposal }
 sections:
   - kind: steps
     title: Three ways we help
     lead: "Some PIs want a few sections to paste in. Others want a partner on the whole technical story. Pick the level that fits."
     items:
-      - { title: Our sections, text: "We send a quote and statement of work, budget justification text, and descriptions of our facilities, platform and sustainability plan, ready to drop into your proposal." }
+      - { title: Our sections, text: "We send a quote and statement of work, budget justification text, and descriptions of our facilities, platform, and sustainability plan, ready to drop into your proposal." }
       - { title: Co-writing, text: "We draft the technical and cyberinfrastructure parts with you. You own the science and the narrative, and we make sure the two fit." }
       - { title: Full drafting, text: "For larger collaborations, we write the proposal with you from outline to submission, working from your goals and your science." }
   - kind: list
@@ -21,7 +21,7 @@ sections:
     items:
       - { title: Facilities paragraph., text: "Our development and hosting capacity, written as a facilities section: managed hosting for the Connect.CI platform, automated testing on every change, daily database and file backups, and open source code on GitHub." }
       - { title: Budget justification text., text: "Contractual services lines with our current rates, in the NSF budget justification format." }
-      - { title: Quote and statement of work., text: "Scope, deliverables, timeline and cost, so your grants office can budget and justify our contract. If we join as an unfunded partner instead, we send a letter of collaboration in NSF's one-sentence format." }
+      - { title: Quote and statement of work., text: "Scope, deliverables, timeline, and cost, so your grants office can budget and justify our contract. If we join as an unfunded partner instead, we send a letter of collaboration in NSF's one-sentence format." }
       - { title: Lead time., text: "Six to eight weeks before the deadline for co-writing or full drafting, two to three weeks for our sections." }
   - kind: cards
     title: What you can count on
@@ -29,10 +29,10 @@ sections:
       - { title: Realistic scope, text: "A budget and timeline we can deliver, scoped by deliverable, so the work you propose is the work that ships." }
       - { title: A sustainability story, text: "Open source and a shared platform mean your investment outlives the award." }
       - { title: "A small, named team", text: "The people in the proposal are the people who do the work." }
-      - { title: Writing reviewers can follow, text: "Plain language, specific numbers and no buzzwords." }
+      - { title: Writing reviewers can follow, text: "Plain language, specific numbers, and no buzzwords." }
   - kind: logos
     title: Programs we have worked with
-    body: "Our work has been funded through ACCESS (NSF), MGHPCC, CU Boulder, the Ohio Supercomputer Center and Texas A&M, among others."
+    body: "Our work has been funded through ACCESS (NSF), MGHPCC, CU Boulder, the Ohio Supercomputer Center, and Texas A&M, among others."
     # logo: a file name in src/assets/logos/ (leave it out to show the name as text).
     # award: the public NSF award number only, never our contract numbers with awardees.
     # Programs and awards as acknowledged in the Connect.CI PEARC 2026 paper.
@@ -47,6 +47,6 @@ sections:
     body: "The earlier the better. Six to eight weeks before the deadline for co-writing or full drafting, two to three weeks for our sections. If your deadline is close, contact us anyway and we will tell you what is realistic."
 cta:
   title: Tell us about your proposal
-  body: "Send the solicitation, your deadline and a few lines about your idea. We will reply within two days with how we can help."
+  body: "Send the solicitation, your deadline, and a few lines about your idea. We will reply within two days with how we can help."
   button: Talk to us
   href: /contact/?audience=proposal

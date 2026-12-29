@@ -1,7 +1,7 @@
 # Case story copy, from its board. Edit text freely; bracketed [PLACEHOLDERS] block launch.
 name: Eggz
 title: "Building a social investing app, and the company around it"
-description: "How we helped Eggz go from an idea to a company preparing to launch: the brand, the social investing app, the business around it and the ads."
+description: "How we helped Eggz go from an idea to a company preparing to launch: the brand, the social investing app, the business around it, and the ads."
 order: 5
 area: startups
 phase: 1
@@ -61,17 +61,17 @@ chapters:
       - caption: "Eggz for every occasion (sample Eggz and events shown)"
         image:
           src: ../../assets/work/eggz-app-phones.jpg
-          alt: "Two Eggz phone screens: a baby’s Egg with nine contributions and a Contribute button, and a grid of sample events, including a wedding, a graduation and birthdays."
+          alt: "Two Eggz phone screens: a baby’s Egg with nine contributions and a Contribute button, and a grid of sample events, including a wedding, a graduation, and birthdays."
         bare: true
   - level: 3
     title: The business around it
     body: |-
-      A product is only part of a company. We worked with Eggz's founder on business planning, pricing, partnerships and launch, so decisions about the product and the business were made together.
+      A product is only part of a company. We worked with Eggz's founder on business planning, pricing, partnerships, and launch, so decisions about the product and the business were made together.
     figures:
       - caption: "Built for the whole family"
         image:
           src: ../../assets/work/eggz-family.jpg
-          alt: "A smiling family of three generations, with grandparents, parents and two boys, gathered in a kitchen."
+          alt: "A smiling family of three generations, with grandparents, parents, and two boys, gathered in a kitchen."
   - level: 3
     title: Getting the word out
     body: |-

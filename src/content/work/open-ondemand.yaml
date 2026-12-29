@@ -11,7 +11,7 @@ phase: 1
 heroImage:
   src: ../../assets/work/open-ondemand-logo.svg
   alt: The Open OnDemand logo
-description: "How we refreshed openondemand.org and built the Open OnDemand Community Hub, Appverse app catalog and Contributor Wall."
+description: "How we refreshed openondemand.org and built the Open OnDemand Community Hub, Appverse app catalog, and Contributor Wall."
 link:
   href: https://openondemand.org/
   label: Visit openondemand.org
@@ -42,9 +42,9 @@ chapters:
   - level: 2
     title: Our approach
     body: |-
-      **Refresh the brand, simplify the paths.** We refreshed openondemand.org to match the Open OnDemand brand and streamlined the navigation, so people reach what they came for in fewer clicks: running it, administering it or contributing to it.
+      **Refresh the brand, simplify the paths.** We refreshed openondemand.org to match the Open OnDemand brand and streamlined the navigation, so people reach what they came for in fewer clicks: running it, administering it, or contributing to it.
 
-      Behind the scenes, GitHub Actions automate the Pantheon workflow, so every change is built, tested and deployed the same way.
+      Behind the scenes, GitHub Actions automate the Pantheon workflow, so every change is built, tested, and deployed the same way.
     figures:
       - caption: The Open OnDemand home page
         image:
@@ -82,7 +82,7 @@ chapters:
 
       - Anyone can submit an app from GitHub
       - Submissions sync on a schedule
-      - Moderators review, rate and flag issues before they are published
+      - Moderators review, rate, and flag issues before they are published
       - More than 100 apps, and a best paper award at PEARC 2026
     link:
       href: https://openondemand.connectci.org/appverse
@@ -95,7 +95,7 @@ chapters:
   - level: 3
     title: Contributor Wall
     body: |-
-      **Credit for contributions from the community.** On the Open OnDemand Community Hub, built on Connect.CI, the Contributor Wall shows code, documentation, forum and Appverse contributions across the year, with a rotating Community Spotlight.
+      **Credit for contributions from the community.** On the Open OnDemand Community Hub, built on Connect.CI, the Contributor Wall shows code, documentation, forum, and Appverse contributions across the year, with a rotating Community Spotlight.
 
       - A year-long activity calendar of GitHub and Discourse contributions, updated daily, for the whole community and on each member's profile
       - Custom badges, awarded automatically from contribution activity, or by hand for work that doesn't show up in the data

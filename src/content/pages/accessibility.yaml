@@ -13,7 +13,7 @@ sections:
     items:
       - { title: Automated tests., text: "Before each launch, axe checks every page at phone and desktop widths against the WCAG 2.2 A and AA rules." }
       - { title: Layout and keyboard., text: "Every page is tested at 320 pixels wide, with JavaScript off and with motion turned off, and every control is at least 44 pixels." }
-      - { title: Review., text: "Alt text, link text and form messages are reviewed with every change." }
+      - { title: Review., text: "Alt text, link text, and form messages are reviewed with every change." }
   - kind: list
     title: Known limitations
     items:
